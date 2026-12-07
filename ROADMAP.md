@@ -1,6 +1,6 @@
 # Roadmap
 
-Updated 2026-11-23. Also on the website: https://aacf.adriansaxton.com/roadmap/
+Updated 2026-12-07. Also on the website: https://aacf.adriansaxton.com/roadmap/
 
 What is planned for the AI Adoption Controls Framework. Each item has an issue for discussion; ideas for new items are welcome in [Discussions](https://github.com/adriansaxton/AACF/discussions/categories/ideas).
 
@@ -16,17 +16,19 @@ Progress on GitHub, by milestone: https://github.com/adriansaxton/AACF/milestone
 
 - **Cross-reference: OWASP Top 10 for Agentic Applications** ([#4](https://github.com/adriansaxton/AACF/issues/4)). Map the OWASP Top 10 for Agentic Applications to the agentic AI overlay criteria and the security controls, giving the agentic criteria a dedicated security source. *Done, target 1.2.*
 
+- **Cross-reference: CSA AI Controls Matrix** ([#6](https://github.com/adriansaxton/AACF/issues/6)). A cross-reference to the CSA AI Controls Matrix v1.1.1 by control ID, published with the Cloud Security Alliance's agreement. It shows where the framework's controls meet the AICM and which security detail it leaves to the AICM. *Done, target 1.3.*
+
 - **OSCAL export** ([#14](https://github.com/adriansaxton/AACF/issues/14)). Publish the controls and criteria in OSCAL, NIST's open format for control catalogues, alongside the JSON and CSV, so compliance tools that read OSCAL can import the framework without custom work. *Done, target 1.2.*
 
 ## Next
 
-- **Lite version** ([#5](https://github.com/adriansaxton/AACF/issues/5)). A short baseline of about twenty foundation controls with a quick self-assessment and a simple result, as a front door to the full framework. It will include a guide for small teams showing how the eight owner roles combine when two or three people share them. *Planned.*
+- **Lite version** ([#5](https://github.com/adriansaxton/AACF/issues/5)). A short baseline of about twenty foundation controls with a quick self-assessment and a simple result, as a front door to the full framework. It starts with a few plain questions about the organisation, so nobody needs to know the framework's terms to begin, and the result shows who owns each gap. It will include a guide for small teams showing how the eight owner roles combine when two or three people share them. *Planned.*
+
+- **An easier way into the self-assessment** ([#19](https://github.com/adriansaxton/AACF/issues/19)). Two ways to start the self-assessment. A guided route asks a few plain questions about the organisation and works out which parts of the framework apply. A direct route is for people who already know their setup and want to go straight to the questions. The choice of standards moves to an optional later step, and both routes will be tried with business leaders before release. *Planned.*
 
 - **Meeting criteria through supplier assurance** ([#16](https://github.com/adriansaxton/AACF/issues/16)). For AI obtained from suppliers, show which criteria can be met with supplier evidence, contract terms or independent evaluations, and which always need the organisation's own practice. *Planned.*
 
 ## Later
-
-- **Cross-reference: CSA AI Controls Matrix** ([#6](https://github.com/adriansaxton/AACF/issues/6)). A cross-reference to the CSA AI Controls Matrix by control ID. Prepared, and waiting on permission from the Cloud Security Alliance to publish. *Waiting.*
 
 - **Agentic AI: identity, delegation and limits** ([#7](https://github.com/adriansaxton/AACF/issues/7)). Further agentic criteria on the identity and credentials an agent holds, least privilege for the tools it can use, running agents in a contained environment, undoing an agent's actions, agents acting for other agents, and spending and resource limits. Theme A1 in what the framework does not cover. *Planned.*
 

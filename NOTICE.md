@@ -30,8 +30,11 @@ is the author's own interpretation. No source owner has endorsed it.
 - **OWASP Top 10 for LLM Applications 2026 and OWASP Top 10 for Agentic Applications 2026.** OWASP GenAI Security
   Project, https://genai.owasp.org, licensed under CC BY-SA 4.0. Referenced by risk identifier; risk names are cited
   as names, with descriptions in the author's own words. No OWASP endorsement is implied.
-- **CSA AI Controls Matrix (AICM).** Not included in this release. A cross-reference will be added only with the
-  Cloud Security Alliance's permission.
+- **CSA AI Controls Matrix (AICM) v1.1.1.** The work of the Cloud Security Alliance (CSA),
+  https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1. Referenced by control ID only, with CSA's agreement; the short descriptions
+  are the author's own and no AICM text is reproduced. This is the author's mapping, not a CSA mapping, and it
+  has not been reviewed or endorsed by CSA. The AICM remains under CSA's copyright terms and is not covered by
+  the licences in this repository; obtain it from the CSA.
 
 ## Name, logo and website
 

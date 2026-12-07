@@ -1,11 +1,11 @@
 {
  "catalog": {
-  "uuid": "c90ee8e2-e50d-58b4-96f8-700da2595f26",
+  "uuid": "bdefb3d7-e5f9-5bff-8dd1-d98e183a1dbf",
   "metadata": {
    "title": "AI Adoption Controls Framework (AACF)",
-   "published": "2026-11-15T00:00:00Z",
-   "last-modified": "2026-11-15T00:00:00Z",
-   "version": "1.2.1",
+   "published": "2026-12-07T00:00:00Z",
+   "last-modified": "2026-12-07T00:00:00Z",
+   "version": "1.3.0",
    "oscal-version": "1.2.3",
    "props": [
     {
@@ -402,6 +402,12 @@
         "name": "lifecycle-stage",
         "value": "design",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -1279,6 +1285,18 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "ISO42001 4.1",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -1564,6 +1582,12 @@
         "name": "lifecycle-stage",
         "value": "strategy",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM I&S-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -2447,6 +2471,42 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 4.5",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -2888,6 +2948,18 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
         "value": "ISO42001 5.1",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -3237,6 +3309,18 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -3682,6 +3766,18 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "GDSPB P10",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -4058,6 +4154,24 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -4467,6 +4581,36 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DCS-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DCS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -4954,6 +5098,48 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM A&A-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "ATRS Scope exemptions",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -5395,6 +5581,30 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM A&A-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 7.2",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -5701,6 +5911,12 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-20",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -6576,6 +6792,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 3.1",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -6906,6 +7128,48 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -7508,6 +7772,30 @@
         "name": "lifecycle-stage",
         "value": "deploy",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-22",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -8206,6 +8494,30 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM A&A-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "ATRS Scope mandatory organisations",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -8710,6 +9022,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
         "value": "GDSPB P2",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -9170,6 +9488,12 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -9648,6 +9972,30 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-17",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -10181,6 +10529,18 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 4.2",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -10645,6 +11005,48 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -12870,6 +13272,18 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM DSP-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM I&S-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 6.3",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -13727,6 +14141,30 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DCS-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -14760,6 +15198,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM I&S-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "OWASPASI ASI02",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -15051,6 +15495,60 @@
         "name": "lifecycle-stage",
         "value": "acquire_build",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IPY-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -15498,6 +15996,54 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM BCR-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IPY-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IPY-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 3.3",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -15776,6 +16322,30 @@
         "name": "lifecycle-stage",
         "value": "deploy",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -16315,6 +16885,36 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM AIS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 7.4",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -16694,6 +17294,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM GRC-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
         "value": "GDSPB P7",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -16994,6 +17600,54 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -18167,6 +18821,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM DSP-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 2.1",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -18464,6 +19124,18 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-23",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-24",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -18854,6 +19526,30 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM DCS-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DCS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 5.1",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -19154,6 +19850,36 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-22",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -19692,6 +20418,72 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM DSP-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 2.3",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -20062,6 +20854,72 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DCS-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-17",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM I&S-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -20504,6 +21362,36 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-20",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-23",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -21018,6 +21906,36 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM HRS-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM I&S-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM UEM-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 4.5",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -21365,6 +22283,54 @@
         "name": "lifecycle-stage",
         "value": "acquire_build",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -21833,6 +22799,30 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM DCS-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-19",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 6.6",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -22110,6 +23100,54 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-18",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IPY-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -22525,6 +23563,120 @@
         "name": "lifecycle-stage",
         "value": "retire",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-23",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -23239,6 +24391,36 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM AIS-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 2.2",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -23947,6 +25129,48 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM BCR-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DCS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 5.1",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -24285,6 +25509,24 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM CCC-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM UEM-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM UEM-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "UKDAIEF Privacy 8",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -24552,6 +25794,54 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -25061,6 +26351,66 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-21",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -25619,6 +26969,132 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM AIS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-21",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 2.4",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -26110,6 +27586,60 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM AIS-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-17",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM IAM-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM UEM-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 2.5",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -26493,6 +28023,108 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM CCC-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -26921,6 +28553,48 @@
         "name": "lifecycle-stage",
         "value": "deploy",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -27473,6 +29147,30 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -28428,6 +30126,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM HRS-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "ISO42001 7.2",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -28740,6 +30444,30 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM HRS-14",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
        },
        {
         "name": "cross-reference",
@@ -31314,6 +33042,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM SEF-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "MITREAIMM P3.1",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "direct"
@@ -32436,6 +34170,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM MDS-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "ATRS Tier 2 Description and rationale",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -32849,6 +34589,84 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM AIS-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-12",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM DSP-21",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM GRC-11",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-15",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM LOG-16",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-10",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM TVM-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -33916,6 +35734,24 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM SEF-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-09",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "AICSCOP 10.3",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -34262,6 +36098,60 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM A&A-01",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM A&A-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM A&A-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM A&A-04",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM A&A-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM A&A-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "direct"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM MDS-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM STA-13",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -35108,6 +36998,12 @@
        },
        {
         "name": "cross-reference",
+        "value": "AICM A&A-02",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
         "value": "ISO42001 4.4",
         "ns": "https://aacf.adriansaxton.com/ns/oscal",
         "class": "partial"
@@ -35380,6 +37276,18 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM A&A-06",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-05",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -35673,6 +37581,24 @@
         "name": "lifecycle-stage",
         "value": "operate",
         "ns": "https://aacf.adriansaxton.com/ns/oscal"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM BCR-07",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-03",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
+       },
+       {
+        "name": "cross-reference",
+        "value": "AICM SEF-08",
+        "ns": "https://aacf.adriansaxton.com/ns/oscal",
+        "class": "partial"
        },
        {
         "name": "cross-reference",
@@ -36033,6 +37959,22 @@
   ],
   "back-matter": {
    "resources": [
+    {
+     "uuid": "6c6531c3-b697-50d6-9d44-2e760bb5fadb",
+     "title": "CSA AI Controls Matrix (AICM) v1.1.1",
+     "props": [
+      {
+       "name": "source-code",
+       "value": "AICM",
+       "ns": "https://aacf.adriansaxton.com/ns/oscal"
+      }
+     ],
+     "rlinks": [
+      {
+       "href": "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1"
+      }
+     ]
+    },
     {
      "uuid": "938cd1ad-8278-5364-b37b-641fb3d2b865",
      "title": "AI Cyber Security Code of Practice",

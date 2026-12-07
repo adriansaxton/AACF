@@ -1,0 +1,2183 @@
+# CSA AI Controls Matrix (AICM v1.1.1) mapping
+# One entry per AICM control (247, 18 domains), read from the AICM v1.1.1 workbook in resources/sources/csa-aicm-v1.1/.
+# The AICM is the work of the Cloud Security Alliance (CSA): https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1
+# Published with CSA's agreement, by control ID only: labels and notes are the author's own words and no
+# AICM text is reproduced. This is the author's mapping, not a CSA mapping, and has not been reviewed or endorsed by
+# CSA. The AICM remains under CSA's copyright terms and is not covered by this repository's licences.
+#
+# strength: direct  = the control at Level 3 would meet the AICM control's substance
+#           partial = covers part of it; the note says what is missing
+# "out of scope:" = security or IT infrastructure detail this framework deliberately delegates to AICM itself (the SEC
+# domain is a bridge: adoption-level objectives only). "gap:" = an adoption-level ask no control yet meets.
+
+source: AICM
+status: draft
+mapped_by: drafted with AI assistance, 2026-11-09
+reviewed_by: the author, 2026-12-07
+checked: '2026-11-26'
+items:
+- ref: A&A-01
+  label: Documented, reviewed approach to audit and assurance
+  controls:
+  - id: MON-05
+    strength: partial
+  - id: GOV-07
+    strength: partial
+  note: MON-05 defines the assurance approach and audits the governance arrangements on a set cycle, and GOV-07 gives internal
+    audit an AI step. No control requires that approach to be owned, approved and reviewed on a cycle or on significant change.
+  confidence: high
+- ref: A&A-02
+  label: Regular independent audit against recognised standards
+  controls:
+  - id: MON-05
+    strength: direct
+  - id: MON-07
+    strength: partial
+  note: MON-05 Level 3 requires the AI governance arrangements as a whole to be independently audited on a set cycle, alongside
+    risk based independent review of each use; MON-07 adds periodic self assessment.
+  confidence: medium
+  confidence_note: a reviewer could see MON-05 as partial, since MON-05.7 sets a cycle but asks for no yearly audit against
+    recognised standards; MON-07 self assessment adds little as it is not independent
+- ref: A&A-03
+  label: Audits planned by risk and triggered by change
+  controls:
+  - id: MON-05
+    strength: direct
+  note: MON-05 Level 3 sets independent review depth and frequency by risk tier and also triggers reviews on material change
+    or emerging risk.
+  confidence: high
+- ref: A&A-04
+  label: Checking compliance with applicable obligations and standards
+  controls:
+  - id: MON-05
+    strength: direct
+  - id: RSK-04
+    strength: partial
+  - id: GOV-08
+    strength: partial
+  note: MON-05 Level 3 assurance reviews check compliance against the obligations register kept under RSK-04; GOV-08 checks
+    compliance with the AI policy.
+  confidence: medium
+  confidence_note: a reviewer could see MON-05 as partial, since the register under RSK-04.1 lists legal and regulatory obligations
+    and standards but does not name contractual terms
+- ref: A&A-05
+  label: Managed process for running audits end to end
+  controls:
+  - id: MON-05
+    strength: partial
+  note: MON-05 plans review depth and frequency by risk tier, records each finding with an owner and remediation date, and
+    tracks and reports finding status; evidence handling, producing audit reports and looking back over past audits are left
+    to the organisation's audit function.
+  confidence: medium
+  confidence_note: a reviewer could see MON-05 as nearer direct through MON-05.1, MON-05.5 and MON-05.6; partial rests on
+    evidence handling and report production
+- ref: A&A-06
+  label: Corrective action plans for audit findings
+  controls:
+  - id: MON-05
+    strength: direct
+  - id: MON-08
+    strength: partial
+  note: MON-05 Level 3 gives each finding an owner and a remediation date set by risk, with status reported to leadership
+    through MON-08.
+  confidence: high
+- ref: AIS-01
+  label: Owned policy for securing applications
+  controls: []
+  note: 'out of scope: general application security policy, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: AIS-02
+  label: Baseline security requirements for applications
+  controls:
+  - id: SEC-01
+    strength: partial
+  - id: TEC-02
+    strength: partial
+  note: SEC-01 requires a recognised AI security baseline written into security standards and applied before go live, and
+    TEC-02 applies reference patterns through design review; the application requirements themselves sit in the baseline.
+  confidence: medium
+  confidence_note: a reviewer could see SEC-01 as direct through SEC-01.1 to SEC-01.3 for AI applications; partial rests on
+    a baseline being adopted rather than application requirements being set
+- ref: AIS-03
+  label: Security metrics for applications tied to objectives
+  controls: []
+  note: 'out of scope: technical and operational security metrics, delegated to AICM via the SEC bridge; MON-01 measures are
+    performance and outcome measures, not security.'
+  confidence: high
+- ref: AIS-04
+  label: Security built into every development lifecycle stage
+  controls:
+  - id: SEC-02
+    strength: partial
+  - id: OPM-06
+    strength: partial
+  - id: SEC-06
+    strength: partial
+  - id: PPL-05
+    strength: partial
+  note: Threat modelling (SEC-02), AI engineering practice (OPM-06), security testing before release (SEC-06) and secure development
+    training (PPL-05) cover parts; no control requires a defined secure lifecycle running from requirements to operation.
+  confidence: medium
+  confidence_note: a reviewer could see OPM-06 as stronger through OPM-06.1 and OPM-06.5, which build security in from design
+    for all AI delivery; partial rests on no lifecycle that runs on into operation
+- ref: AIS-05
+  label: Security testing and acceptance before each release
+  controls:
+  - id: SEC-06
+    strength: direct
+  - id: TEC-06
+    strength: partial
+  - id: TEC-05
+    strength: partial
+  note: SEC-06 Level 3 security tests every release against the threat model; TEC-06 agrees acceptance criteria before testing
+    and signs off results before every release. Automation is left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could see SEC-06 as partial, since SEC-06.1 tests against the threat model but security acceptance
+    criteria come only from TEC-06.1, which covers accuracy, robustness and behaviour
+- ref: AIS-06
+  label: Standardised, secure deployment of applications
+  controls:
+  - id: TEC-05
+    strength: partial
+  - id: TEC-02
+    strength: partial
+  note: TEC-05 releases through a controlled, approved process and TEC-02 sets standard patterns; secure and automated deployment
+    mechanics are left to the baseline.
+  confidence: high
+- ref: AIS-07
+  label: Fixing security weaknesses found in applications
+  controls:
+  - id: SEC-05
+    strength: partial
+  - id: SEC-03
+    strength: partial
+  - id: OPM-07
+    strength: partial
+  note: SEC-05 runs a vulnerability disclosure route into incident handling, SEC-03 tracks disclosed weaknesses in external
+    models and components through to mitigation and OPM-07 provides problem management; fixing weaknesses in the organisation's
+    own code, with timescales and automated patching, is left to the baseline.
+  confidence: high
+- ref: AIS-08
+  label: Protecting programmatic interfaces
+  controls: []
+  note: 'out of scope: interface security measures, delegated to AICM via the SEC bridge; TEC-04 asks for supported, documented
+    interfaces but not their security.'
+  confidence: medium
+  confidence_note: a reviewer could see TEC-04 as partial through TEC-04.4 and TEC-04.5, which limit and approve what AI can
+    do through interfaces; out of scope rests on the protective measures themselves
+- ref: AIS-09
+  label: Screening inputs for adversarial or unwanted content
+  controls:
+  - id: TEC-02
+    strength: partial
+  - id: SEC-02
+    strength: partial
+  - id: SEC-06
+    strength: partial
+  - id: TEC-06
+    strength: partial
+  note: TEC-02 builds input guardrails proportionate to risk into reference patterns, SEC-02 assesses input manipulation threats,
+    SEC-06 tests attempts to bypass safeguards and TEC-06 keeps use within its operating conditions; what each guardrail screens
+    for, and how, is left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could see TEC-02 as direct through TEC-02.5, as mapped for TVM-13; partial rests on guardrails
+    being set by risk in patterns rather than every use being required to screen its inputs
+- ref: AIS-10
+  label: Screening outputs for harmful or unwanted content
+  controls:
+  - id: TEC-02
+    strength: partial
+  - id: SEC-04
+    strength: partial
+  - id: MON-02
+    strength: partial
+  - id: TEC-06
+    strength: partial
+  note: TEC-02 builds output guardrails proportionate to risk into reference patterns; SEC-04 technical leakage measures,
+    MON-02 monitoring for sensitive data and unexpected behaviour and TEC-06 harmful output testing cover other parts; what
+    each guardrail screens for, and how, is left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could see TEC-02 as direct through TEC-02.5, as mapped for TVM-13; partial rests on guardrails
+    being set by risk in patterns rather than every use being required to screen its outputs
+- ref: AIS-11
+  label: Limits on what AI agents can reach
+  controls:
+  - id: TEC-04
+    strength: direct
+  - id: DAT-07
+    strength: partial
+  note: TEC-04 Level 3 limits the permissions and actions an AI system or agent holds to what its purpose needs, approved
+    and risk assessed; DAT-07 limits its data access.
+  confidence: high
+- ref: AIS-12
+  label: Version control and review of code
+  controls:
+  - id: TEC-05
+    strength: partial
+  - id: OPM-06
+    strength: partial
+  note: TEC-05 versions models, prompts and configuration and OPM-06 requires AI engineering practice; code review and static
+    analysis are software engineering detail left to the baseline.
+  confidence: high
+- ref: AIS-13
+  label: Running AI tools in isolated environments
+  controls:
+  - id: TEC-04
+    strength: partial
+  note: TEC-04 limits what an AI system or agent can do and lets it be disabled without harm to core systems; the isolation
+    technique itself is left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could treat this as out of scope, since TEC-04.3 and TEC-04.4 limit reach and allow a safe switch
+    off but require no isolation
+- ref: AIS-14
+  label: Securing generative AI caches
+  controls: []
+  note: 'out of scope: technical protection of system caches, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: AIS-15
+  label: Separating system instructions from user content
+  controls: []
+  note: 'out of scope: application and model design measure against instruction injection, delegated to AICM via the SEC bridge;
+    SEC-02 only requires the threat to be assessed.'
+  confidence: medium
+  confidence_note: a reviewer could see SEC-02 and SEC-06 as partial through SEC-02.6 and SEC-06.6, which assess and test
+    hidden instructions for agents; out of scope rests on the separation being a design measure
+- ref: BCR-01
+  label: Owned continuity and resilience policy
+  controls:
+  - id: GOV-07
+    strength: partial
+  - id: OPM-09
+    strength: partial
+  note: GOV-07 gives business continuity a defined AI step and OPM-09 puts AI fallbacks into continuity plans. The continuity
+    and resilience policy itself, and its regular review, stay with the organisation's general continuity management.
+  confidence: high
+- ref: BCR-02
+  label: Impact analysis of disruption to set recovery criteria
+  controls:
+  - id: OPM-09
+    strength: direct
+  - id: RSK-02
+    strength: partial
+  note: OPM-09 Level 3 rests fallbacks on an impact analysis of AI unavailability that sets recovery objectives; RSK-02 assesses
+    wider risk.
+  confidence: medium
+  confidence_note: a reviewer could see OPM-09 as partial, since OPM-09.1 sets no review of the impact analysis on a cycle
+    or on change
+- ref: BCR-03
+  label: Strategies to limit disruption and speed recovery
+  controls:
+  - id: OPM-09
+    strength: direct
+  - id: TEC-07
+    strength: partial
+  note: OPM-09 Level 3 gives every AI dependent service a tested fallback or safe stop with recovery objectives from an impact
+    analysis; TEC-07 reduces concentration risk.
+  confidence: high
+- ref: BCR-04
+  label: Approved continuity plan built on that strategy
+  controls:
+  - id: OPM-09
+    strength: direct
+  - id: SEC-05
+    strength: partial
+  note: OPM-09 Level 3 documents a fallback or safe stop for every AI dependent service within continuity plans; SEC-05 links
+    recovery from attack to those plans.
+  confidence: high
+- ref: BCR-05
+  label: Supporting continuity documentation, including from suppliers
+  controls:
+  - id: OPM-09
+    strength: partial
+  - id: RSK-09
+    strength: partial
+  - id: OPM-05
+    strength: partial
+  note: RSK-09 obtains provider instructions for use and OPM-05 keeps exit plans, but no control asks for supplier continuity
+    documentation to be gathered, shared with those who need it and reviewed.
+  confidence: high
+- ref: BCR-06
+  label: Regular testing of continuity plans
+  controls:
+  - id: OPM-09
+    strength: direct
+  - id: SEC-05
+    strength: partial
+  note: OPM-09 Level 3 tests fallbacks on a set cycle; SEC-05 exercises AI security scenarios.
+  confidence: high
+- ref: BCR-07
+  label: Stakeholder communication during disruption
+  controls:
+  - id: OPM-09
+    strength: direct
+  - id: MON-09
+    strength: partial
+  note: OPM-09 Level 3 requires users and affected parties to be told when a fallback or safe stop is in force; MON-09 plans
+    how affected people are told of serious incidents.
+  confidence: medium
+  confidence_note: a reviewer could see OPM-09 as partial, since OPM-09.5 tells users and affected parties but sets no channels
+    with suppliers, staff or others during recovery
+- ref: BCR-08
+  label: Backing up data and proving restores
+  controls:
+  - id: TEC-05
+    strength: partial
+  - id: SEC-05
+    strength: partial
+  note: TEC-05 keeps versioned models, prompts, configuration and data sets for rollback and SEC-05 recovers to a known good
+    state; backup protection and restore testing are left to the baseline.
+  confidence: high
+- ref: BCR-09
+  label: Plan for recovering from disasters
+  controls: []
+  note: 'out of scope: site and infrastructure disaster recovery, delegated to AICM; AI service continuity is OPM-09.'
+  confidence: high
+- ref: BCR-10
+  label: Exercising the disaster plan
+  controls: []
+  note: 'out of scope: disaster recovery exercises for sites and infrastructure, delegated to AICM.'
+  confidence: high
+- ref: BCR-11
+  label: Redundant and dispersed critical equipment
+  controls: []
+  note: 'out of scope: physical equipment redundancy, IT infrastructure detail delegated to AICM.'
+  confidence: high
+- ref: CCC-01
+  label: Owned policy for managing change risk
+  controls:
+  - id: OPM-07
+    strength: partial
+  - id: TEC-05
+    strength: partial
+  - id: RSK-02
+    strength: partial
+  note: OPM-07 requires change management covering model, prompt, data and platform changes for every live AI service, TEC-05
+    releases changes under approval and RSK-02 reassesses risk on material change. No control requires an owned change policy
+    that is approved and reviewed on a cycle or on significant change.
+  confidence: medium
+  confidence_note: a reviewer could keep OPM-07 as direct through OPM-07.3; partial rests on no owned change policy reviewed
+    on a cycle
+- ref: CCC-02
+  label: Approval, testing and release standards for changes
+  controls:
+  - id: TEC-05
+    strength: direct
+  - id: TEC-06
+    strength: direct
+  note: TEC-05 releases versions through an approved, controlled process and TEC-06 tests against agreed criteria with sign
+    off before every release.
+  confidence: medium
+  confidence_note: a reviewer could see TEC-05 and TEC-06 as partial each on its own, since TEC-05.3 controls release and
+    TEC-06.7 signs off testing, and only together do they meet the item
+- ref: CCC-03
+  label: Operating a change procedure for assets
+  controls:
+  - id: OPM-07
+    strength: direct
+  - id: TEC-05
+    strength: partial
+  note: OPM-07 Level 3 runs change management for every live AI service, covering model, prompt, data and hosting platform
+    changes; TEC-05 releases those changes through an approved, controlled process.
+  confidence: high
+- ref: CCC-04
+  label: Only authorised additions, updates and removals
+  controls:
+  - id: GOV-03
+    strength: direct
+  - id: TEC-05
+    strength: partial
+  - id: TEC-08
+    strength: partial
+  - id: POR-09
+    strength: partial
+  note: GOV-03 Level 3 sets who may approve, change and retire each class of AI use; TEC-05 approves releases, TEC-08 detects
+    unapproved tools and POR-09 governs removal.
+  confidence: medium
+  confidence_note: a reviewer could see GOV-03 as partial, since GOV-03.1 sets approval rights for classes of AI use rather
+    than for each change to an asset, with enforcement resting on TEC-05.3
+- ref: CCC-05
+  label: Contract limits on changes affecting customers
+  controls:
+  - id: OPM-04
+    strength: partial
+  note: OPM-04 covers the customer side by requiring notice of model changes from suppliers; limiting provider changes to
+    authorised requests within service agreements is not required.
+  confidence: medium
+  confidence_note: a reviewer could see this as a gap, since OPM-04.4 asks only for notice of model changes, not that changes
+    need the customer's agreement
+- ref: CCC-06
+  label: Documented configuration baselines kept under review
+  controls:
+  - id: TEC-05
+    strength: partial
+  note: TEC-05 known good versions of models, prompts and configuration act as baselines for AI; infrastructure configuration
+    baselines and their review are left to the baseline.
+  confidence: high
+- ref: CCC-07
+  label: Alerting on drift from approved configuration
+  controls: []
+  note: 'out of scope: technical configuration drift detection, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CCC-08
+  label: Handling emergency and exceptional changes
+  controls:
+  - id: GOV-08
+    strength: partial
+  - id: OPM-07
+    strength: partial
+  note: GOV-08 runs a recorded exception process with approval and expiry and OPM-07 runs change management, but neither provides
+    an emergency change route.
+  confidence: high
+- ref: CCC-09
+  label: Rolling back to a known good state
+  controls:
+  - id: TEC-05
+    strength: direct
+  - id: SEC-05
+    strength: partial
+  note: TEC-05 Level 3 requires every live use of AI to be able to roll back to a previous known good version.
+  confidence: high
+- ref: CEK-01
+  label: Owned cryptography and key policy
+  controls: []
+  note: 'out of scope: cryptography and key management policy, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-02
+  label: Roles for cryptography and key handling
+  controls: []
+  note: 'out of scope: cryptographic roles, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-03
+  label: Encrypting data at rest, in transit, in use
+  controls: []
+  note: 'out of scope: encryption specifics, delegated to AICM via the SEC bridge; SEC-04 sets information rules but not encryption.'
+  confidence: high
+- ref: CEK-04
+  label: Choosing standard algorithms by data class
+  controls: []
+  note: 'out of scope: encryption algorithm choice, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-05
+  label: Change control for cryptographic technology
+  controls: []
+  note: 'out of scope: change control for cryptographic systems, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-06
+  label: Weighing effects of cryptographic changes
+  controls: []
+  note: 'out of scope: cost and risk analysis of cryptographic changes, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-07
+  label: Risk programme for encryption and keys
+  controls: []
+  note: 'out of scope: encryption risk management detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-08
+  label: Customers managing their own keys
+  controls: []
+  note: 'out of scope: provider key management capability, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-09
+  label: Auditing cryptographic systems and processes
+  controls: []
+  note: 'out of scope: audit of key management, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-10
+  label: Generating keys with accepted libraries
+  controls: []
+  note: 'out of scope: key generation, cryptographic key management detail delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-11
+  label: One purpose per key
+  controls: []
+  note: 'out of scope: key management detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-12
+  label: Rotating keys on a set period
+  controls: []
+  note: 'out of scope: key rotation, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-13
+  label: Revoking compromised or orphaned keys
+  controls: []
+  note: 'out of scope: key revocation, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-14
+  label: Destroying keys no longer needed
+  controls: []
+  note: 'out of scope: key destruction, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-15
+  label: Holding new keys until authorised
+  controls: []
+  note: 'out of scope: key activation states, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-16
+  label: Approving moves in and out of suspension
+  controls: []
+  note: 'out of scope: key suspension, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-17
+  label: Deactivating keys at expiry
+  controls: []
+  note: 'out of scope: key deactivation, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-18
+  label: Secure, least privilege key archive
+  controls: []
+  note: 'out of scope: key archival, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-19
+  label: Restricting use of compromised keys
+  controls: []
+  note: 'out of scope: handling of compromised keys, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-20
+  label: Weighing key recovery against exposure
+  controls: []
+  note: 'out of scope: key recovery risk decisions, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: CEK-21
+  label: Tracking all cryptographic material
+  controls: []
+  note: 'out of scope: key inventory, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: DCS-01
+  label: Rules for protecting sites and equipment
+  controls: []
+  note: 'out of scope: physical and environmental security, delegated to AICM.'
+  confidence: high
+- ref: DCS-02
+  label: Wiping or destroying equipment used off site
+  controls:
+  - id: POR-09
+    strength: partial
+  note: POR-09.3 covers reuse, recycling or disposal of hardware dedicated to an AI use when it is retired, and POR-09.2 covers
+    disposal of its data; equipment used off site in general, and a destruction method that prevents recovery, are left to
+    AICM.
+  confidence: medium
+  confidence_note: a reviewer could keep this out of scope, since POR-09.3 concerns retiring hardware dedicated to AI rather
+    than kit used off site; partial rests on POR-09.3 hardware disposal and POR-09.2 disposal of data
+- ref: DCS-03
+  label: Authorising moves of assets to other locations
+  controls:
+  - id: TEC-03
+    strength: partial
+  - id: DAT-07
+    strength: partial
+  note: TEC-03 sets where AI may be hosted and data processed and DAT-07 governs sharing by agreement; authorising each physical
+    relocation of hardware or media is left to AICM.
+  confidence: medium
+  confidence_note: a reviewer could treat this as out of scope, since neither control authorises individual moves of hardware
+    or media; partial rests on TEC-03.1 location rules and DAT-07.3 sharing agreements
+- ref: DCS-04
+  label: Safe and secure working premises
+  controls: []
+  note: 'out of scope: premises security, delegated to AICM.'
+  confidence: high
+- ref: DCS-05
+  label: Moving physical media securely
+  controls: []
+  note: 'out of scope: physical media transport, delegated to AICM.'
+  confidence: high
+- ref: DCS-06
+  label: Classifying assets by business risk
+  controls:
+  - id: GOV-06
+    strength: partial
+  - id: DAT-04
+    strength: partial
+  note: GOV-06.2 gives every AI use a risk tier and GOV-06.5 links it to its models and data sets, and DAT-04.3 records each
+    data set's sensitivity; physical and infrastructure assets, and models as assets in their own right, are not rated for
+    business risk.
+  confidence: medium
+  confidence_note: a reviewer could see the AI side as better covered once DAT-04.3 sensitivity is counted; partial rests
+    on physical assets and models not being rated for business risk
+- ref: DCS-07
+  label: Catalogue tracking assets across sites
+  controls:
+  - id: GOV-06
+    strength: partial
+  - id: DAT-04
+    strength: partial
+  - id: TEC-07
+    strength: partial
+  note: GOV-06 inventories AI uses with their models, data sets and integrations, DAT-04 catalogues data and TEC-07.1 keeps
+    a bill of materials for each AI service; tracking physical assets by site is left to AICM.
+  confidence: medium
+  confidence_note: a reviewer could see the logical assets as fully covered through GOV-06.5 and TEC-07.1; partial rests on
+    physical assets by site being outside AACF
+- ref: DCS-08
+  label: Physical security perimeters
+  controls: []
+  note: 'out of scope: datacentre physical security, delegated to AICM.'
+  confidence: high
+- ref: DCS-09
+  label: Device identity used to authenticate connections
+  controls: []
+  note: 'out of scope: device authentication, IT infrastructure detail delegated to AICM.'
+  confidence: high
+- ref: DCS-10
+  label: Controlled, logged entry to secure areas
+  controls: []
+  note: 'out of scope: physical access control, delegated to AICM.'
+  confidence: high
+- ref: DCS-11
+  label: Surveillance of facility perimeter and entrances
+  controls: []
+  note: 'out of scope: datacentre surveillance, delegated to AICM.'
+  confidence: high
+- ref: DCS-12
+  label: Training facility staff for adverse events
+  controls: []
+  note: 'out of scope: datacentre staff training, delegated to AICM.'
+  confidence: high
+- ref: DCS-13
+  label: Protecting power and network cabling
+  controls: []
+  note: 'out of scope: cabling security, delegated to AICM.'
+  confidence: high
+- ref: DCS-14
+  label: Temperature and humidity control systems
+  controls: []
+  note: 'out of scope: datacentre environmental controls, delegated to AICM.'
+  confidence: high
+- ref: DCS-15
+  label: Securing and testing utility services
+  controls: []
+  note: 'out of scope: utilities, delegated to AICM.'
+  confidence: high
+- ref: DCS-16
+  label: Siting critical equipment away from hazards
+  controls: []
+  note: 'out of scope: equipment siting, delegated to AICM.'
+  confidence: high
+- ref: DCS-17
+  label: Security metrics for facilities
+  controls: []
+  note: 'out of scope: datacentre security metrics, delegated to AICM.'
+  confidence: high
+- ref: DCS-18
+  label: Keeping facility operations running
+  controls: []
+  note: 'out of scope: datacentre operational resilience, delegated to AICM; continuity of AI services themselves is OPM-09.'
+  confidence: medium
+  confidence_note: a reviewer could map OPM-09 as partial because the requirement is worded generally; out of scope rests
+    on the datacentre setting of the domain
+- ref: DSP-01
+  label: Data handling policy across the data lifecycle
+  controls:
+  - id: SEC-04
+    strength: partial
+  - id: GOV-07
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: AACF requires AI rules on information classes, an AI step in information management and AI records rules; the organisation's
+    general data protection and handling policy itself sits outside AACF.
+  confidence: high
+- ref: DSP-02
+  label: Unrecoverable disposal of stored data
+  controls:
+  - id: POR-09
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: Disposal of models and data at retirement and deletion rules are required; the sanitisation method for storage media
+    is delegated to AICM via the SEC bridge.
+  confidence: high
+- ref: DSP-03
+  label: Inventory of sensitive and personal data
+  controls:
+  - id: DAT-04
+    strength: direct
+  - id: GOV-06
+    strength: partial
+  note: DAT-04 Level 3 keeps a maintained catalogue of data used or available for AI, with each entry recording its sensitivity
+    classification and whether it holds personal data.
+  confidence: medium
+  confidence_note: a reviewer could see DAT-04 as partial because it covers only data used or available for AI and sets no
+    review cycle; direct rests on DAT-04.1 and DAT-04.3 recording sensitivity and personal data
+- ref: DSP-04
+  label: Classify data by type and sensitivity
+  controls:
+  - id: DAT-04
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  - id: SEC-04
+    strength: partial
+  note: DAT-04 records each data set's sensitivity classification and whether it holds personal data, and DAT-06 classifies
+    inputs and outputs. Classifying data by business criticality is not required.
+  confidence: high
+- ref: DSP-05
+  label: Documented data flows, kept under review
+  controls:
+  - id: TEC-04
+    strength: partial
+  - id: DAT-07
+    strength: partial
+  note: Data flows are documented for each AI integration and sharing follows agreements; there is no organisation-wide data
+    flow record reviewed on a cycle.
+  confidence: medium
+  confidence_note: a reviewer could add DAT-01 for the approved data architecture under DAT-01.4; partial rests on TEC-04.2
+    recording flows per integration with no review cycle
+- ref: DSP-06
+  label: Owners and stewards for sensitive data
+  controls:
+  - id: DAT-02
+    strength: direct
+  - id: GOV-05
+    strength: partial
+  confidence: medium
+  confidence_note: a reviewer could see DAT-02 as partial because it covers only data sets used by AI and sets no periodic
+    review; direct rests on DAT-02.1 and DAT-02.2
+- ref: DSP-07
+  label: Security built in from the design stage
+  controls:
+  - id: OPM-06
+    strength: direct
+  - id: SEC-02
+    strength: partial
+  - id: TEC-02
+    strength: partial
+  - id: PPL-05
+    strength: partial
+  note: OPM-06 Level 3 delivery standards require security by design for all AI delivery; SEC-02 threat modelling and TEC-02
+    patterns support it.
+  confidence: high
+- ref: DSP-08
+  label: Privacy built in and set by default
+  controls:
+  - id: OPM-06
+    strength: direct
+  - id: DAT-05
+    strength: partial
+  - id: RSK-03
+    strength: partial
+  note: OPM-06 Level 3 delivery standards require privacy by design with privacy protective default settings; DAT-05 and RSK-03
+    cover lawful basis and privacy impact.
+  confidence: high
+- ref: DSP-09
+  label: Assess privacy risk before processing personal data
+  controls:
+  - id: RSK-03
+    strength: direct
+  - id: DAT-05
+    strength: partial
+  - id: GOV-07
+    strength: partial
+  note: RSK-03.1 covers privacy, including sensitive inferences, in an impact assessment signed off before go-live (RSK-03.4);
+    DAT-05.1 records the lawful basis and GOV-07.1 gives the data protection process an AI step.
+  confidence: medium
+  confidence_note: a reviewer could see RSK-03 as partial because it is an AI impact assessment that includes privacy rather
+    than a statutory assessment; direct rests on RSK-03.1 and RSK-03.4
+- ref: DSP-10
+  label: Protect transfers of sensitive data
+  controls:
+  - id: DAT-07
+    strength: partial
+  - id: SEC-04
+    strength: partial
+  note: Sharing follows documented agreements and information rules apply to AI tools; technical protection of data in transit
+    is delegated to AICM via the SEC bridge.
+  confidence: high
+- ref: DSP-11
+  label: Handle data subject rights requests
+  controls:
+  - id: DAT-05
+    strength: direct
+  confidence: high
+- ref: DSP-12
+  label: Process personal data only for stated purposes
+  controls:
+  - id: DAT-05
+    strength: direct
+  - id: MON-02
+    strength: partial
+  confidence: medium
+  confidence_note: a reviewer could drop MON-02 because monitoring for misuse under MON-02.1 does not test purpose limits;
+    DAT-05 direct rests on DAT-05.1 and DAT-05.5
+- ref: DSP-13
+  label: Personal data passed to sub-processors
+  controls:
+  - id: TEC-03
+    strength: partial
+  - id: OPM-04
+    strength: partial
+  - id: DAT-07
+    strength: partial
+  note: Subprocessors are checked against hosting rules and contracts cover data use, but there is no defined process for
+    authorising onward processing of personal data in the supply chain.
+  confidence: high
+- ref: DSP-14
+  label: Tell data owners about sub-processors in advance
+  controls:
+  - id: TEC-03
+    strength: partial
+  - id: OPM-04
+    strength: partial
+  note: As a buyer the organisation checks subprocessors and requires transparency terms; the duty to disclose subprocessors
+    to its own customers when it provides AI is not covered.
+  confidence: medium
+  confidence_note: a reviewer could see this as a gap, since the ask is a provider duty to disclose and AACF covers only the
+    buyer side through TEC-03.3 and OPM-04.4
+- ref: DSP-15
+  label: Approval before live data used outside production
+  controls:
+  - id: DAT-07
+    strength: direct
+  - id: POR-06
+    strength: partial
+  note: DAT-07 Level 3 allows live personal or sensitive data in development, test or experimentation only with data owner
+    approval, minimised or protected.
+  confidence: high
+- ref: DSP-16
+  label: Retention, archiving and deletion rules
+  controls:
+  - id: DAT-06
+    strength: direct
+  - id: POR-09
+    strength: partial
+  confidence: medium
+  confidence_note: a reviewer could see DAT-06 as partial because its rules cover AI inputs, outputs and logs rather than
+    wider data holdings; direct rests on DAT-06.1 to DAT-06.3
+- ref: DSP-17
+  label: Protect sensitive data throughout its life
+  controls:
+  - id: SEC-04
+    strength: partial
+  - id: DAT-07
+    strength: partial
+  note: AACF sets information rules and access limits for AI; the technical protection measures across the lifecycle are delegated
+    to AICM via the SEC bridge.
+  confidence: high
+- ref: DSP-18
+  label: Respond to law enforcement data requests
+  controls: []
+  note: 'out of scope: a provider legal procedure for disclosure requests, not specific to AI adoption; left to the organisation''s
+    legal and data protection routes and AICM.'
+  confidence: medium
+  confidence_note: a reviewer could record this as a gap rather than out of scope, since it is a provider legal duty rather
+    than security detail; out of scope rests on it not being specific to AI adoption
+- ref: DSP-19
+  label: Record where data is stored and processed
+  controls:
+  - id: TEC-03
+    strength: direct
+  confidence: medium
+  confidence_note: a reviewer could see TEC-03 as partial because it sets and checks location rules rather than recording
+    each location, backups included; direct rests on TEC-03.1 to TEC-03.3
+- ref: DSP-20
+  label: Trace data sources and disclose them as required
+  controls:
+  - id: DAT-08
+    strength: direct
+  - id: GOV-09
+    strength: partial
+  note: DAT-08 records source, rights and limits for training and test data; publication where the law requires is carried
+    by GOV-09.
+  confidence: medium
+  confidence_note: a reviewer could see DAT-08 as partial because making sources available is carried only in part by GOV-09;
+    direct rests on DAT-08.1 and DAT-08.2 recording and tracing sources
+- ref: DSP-21
+  label: Prevent and detect poisoning of training data
+  controls:
+  - id: SEC-02
+    strength: partial
+  - id: SEC-03
+    strength: partial
+  - id: MON-02
+    strength: partial
+  note: Threat modelling, supply chain checks on datasets and monitoring for unexpected behaviour are required; specific prevention
+    and continuous detection measures are left to the baseline.
+  confidence: high
+- ref: DSP-22
+  label: Privacy enhancing techniques for training data
+  controls:
+  - id: DAT-05
+    strength: direct
+  - id: RSK-03
+    strength: partial
+  note: DAT-05 Level 3 requires privacy enhancing techniques (minimisation, anonymisation, synthetic data and similar) to
+    be considered when personal data trains or tunes AI, informed by the impact assessment (RSK-03), with the decision and
+    reasons recorded.
+  confidence: medium
+  confidence_note: a reviewer could see DAT-05 as partial because DAT-05.4 requires privacy enhancing techniques to be considered
+    rather than used
+- ref: DSP-23
+  label: Validate and version training data, block tampering
+  controls:
+  - id: TEC-05
+    strength: partial
+  - id: DAT-03
+    strength: partial
+  - id: DAT-08
+    strength: partial
+  note: Data sets are versioned with models and checked for quality, but no control requires training data to be protected
+    against unauthorised change or checked for integrity.
+  confidence: medium
+  confidence_note: a reviewer could add SEC-03 for the pre-use security check on external data sets under SEC-03.1; partial
+    rests on TEC-05.2 versioning and DAT-03.2 quality checks
+- ref: DSP-24
+  label: Training data relevant to intended use
+  controls:
+  - id: DAT-03
+    strength: direct
+  confidence: medium
+  confidence_note: a reviewer could read differentiation as keeping test data apart from training data and add TEC-06.4; direct
+    rests on DAT-03.1 relevance and representativeness
+- ref: GRC-01
+  label: Leadership backed AI governance policy
+  controls:
+  - id: GOV-01
+    strength: direct
+  - id: GOV-02
+    strength: partial
+  - id: GOV-07
+    strength: partial
+  confidence: medium
+  confidence_note: a reviewer could see GOV-01 as partial because the ask is a wider information governance programme and
+    GOV-01.4 sets a review date rather than a yearly or change driven review; direct rests on GOV-01.1, GOV-01.4 and GOV-01.6
+    for the AI part
+- ref: GRC-02
+  label: Formal AI risk management programme
+  controls:
+  - id: RSK-02
+    strength: direct
+  - id: RSK-01
+    strength: partial
+  - id: GOV-05
+    strength: partial
+  note: RSK-02 covers assessment, treatment and residual risk in corporate registers; RSK-01 and GOV-05 add board appetite
+    and owner acceptance of residual risk.
+  confidence: medium
+  confidence_note: a reviewer could see RSK-02 as partial on its own, since ownership, acceptance and leadership backing sit
+    in GOV-05.3 and RSK-01.1; direct rests on RSK-02.1, RSK-02.5 and RSK-02.6
+- ref: GRC-03
+  label: Periodic review of organisational policies
+  controls:
+  - id: GOV-01
+    strength: partial
+  - id: GOV-07
+    strength: partial
+  note: The AI policy has a review date and existing processes gain an AI step, but review of all relevant policies on a cycle
+    and on major change is not required.
+  confidence: high
+- ref: GRC-04
+  label: Approved route for policy exceptions
+  controls:
+  - id: GOV-08
+    strength: direct
+  confidence: medium
+  confidence_note: a reviewer could see GOV-08 as partial because GOV-08.2 covers exceptions to the AI policy only, not to
+    every policy in the programme; direct rests on GOV-08.2 and GOV-08.3
+- ref: GRC-05
+  label: Information security programme across all domains
+  controls:
+  - id: GOV-07
+    strength: partial
+  - id: SEC-01
+    strength: partial
+  note: GOV-07 requires security governance to include an AI step and SEC-01 writes an owned AI security baseline into security
+    standards; the security programme itself is delegated to AICM via the SEC bridge.
+  confidence: medium
+  confidence_note: a reviewer could see this as out of scope, since a programme spanning every AICM domain is security detail
+    AACF leaves to the AICM; partial rests on GOV-07.1 and SEC-01.2
+- ref: GRC-06
+  label: Roles for running governance programmes
+  controls:
+  - id: GOV-02
+    strength: direct
+  - id: GOV-03
+    strength: partial
+  - id: GOV-04
+    strength: partial
+  - id: GOV-05
+    strength: partial
+  note: GOV-02.2 gives the accountable executive a written remit; GOV-03.1 decision rights, GOV-04.1 forum terms of reference
+    and GOV-05.1 owners for each use add the other governance roles.
+  confidence: medium
+  confidence_note: a reviewer could see GOV-02 as partial too, since GOV-02.2 sets the executive's remit but no criterion
+    sets out roles for each stage of running the governance programme
+- ref: GRC-07
+  label: Register of applicable legal and regulatory duties
+  controls:
+  - id: RSK-04
+    strength: direct
+  - id: STR-05
+    strength: partial
+  confidence: medium
+  confidence_note: a reviewer could see RSK-04 as partial because RSK-04.1 lists obligations for the use of AI only and does
+    not name contractual duties; direct rests on RSK-04.1 and RSK-04.2
+- ref: GRC-08
+  label: Contact with relevant interest groups
+  controls:
+  - id: OPM-08
+    strength: direct
+  - id: STR-05
+    strength: partial
+  confidence: high
+- ref: GRC-09
+  label: Usage rules for AI services the organisation offers
+  controls:
+  - id: GOV-01
+    strength: direct
+  - id: MON-02
+    strength: partial
+  - id: RSK-07
+    strength: partial
+  note: GOV-01 Level 3 sets, enforces and reviews acceptable use terms for users of AI services the organisation offers to
+    others; MON-02 watches for misuse.
+  confidence: high
+- ref: GRC-10
+  label: AI impact assessment through the lifecycle
+  controls:
+  - id: RSK-03
+    strength: direct
+  - id: RSK-02
+    strength: partial
+  note: RSK-03 covers rights, safety, societal and environmental effects and is kept current; operational, legal and security
+    effects come through RSK-02.
+  confidence: medium
+  confidence_note: a reviewer could see RSK-03 as partial because operational, legal and security effects and telling stakeholders
+    the criteria sit outside it; direct rests on RSK-03.1, RSK-03.3 and RSK-03.5
+- ref: GRC-11
+  label: Regular bias and fairness evaluation
+  controls:
+  - id: RSK-06
+    strength: direct
+  - id: MON-02
+    strength: partial
+  confidence: high
+- ref: GRC-12
+  label: Ethics review body for AI uses
+  controls:
+  - id: RSK-05
+    strength: direct
+  - id: GOV-04
+    strength: partial
+  note: RSK-05 requires a review route with authority to require changes; AACF leaves its form open, and a committee is one
+    way to meet it.
+  confidence: medium
+  confidence_note: a reviewer could see RSK-05 as partial because no criterion requires a standing committee; direct rests
+    on the review route with authority under RSK-05.1 and RSK-05.2
+- ref: GRC-13
+  label: Set required explainability for AI services
+  controls:
+  - id: TEC-02
+    strength: partial
+  - id: RSK-08
+    strength: partial
+  - id: RSK-07
+    strength: partial
+  note: TEC-02 sets the degree of explainability each use needs by risk and audience. No control requires that required degree
+    to be communicated to users and other stakeholders.
+  confidence: medium
+  confidence_note: a reviewer could see TEC-02 as direct through TEC-02.4; partial rests on the required degree not having
+    to be communicated
+- ref: GRC-14
+  label: Evaluate and report achieved explainability
+  controls:
+  - id: TEC-06
+    strength: direct
+  - id: TEC-05
+    strength: partial
+  - id: RSK-08
+    strength: partial
+  note: TEC-06 Level 3 tests the explainability achieved against what was required and records the limits; TEC-05 documentation
+    tells users how the system works and its known limitations.
+  confidence: medium
+  confidence_note: a reviewer could see TEC-06 as partial because TEC-06.6 tests and records but does not communicate; direct
+    rests on TEC-05.5 carrying the limits to users
+- ref: GRC-15
+  label: Human oversight and control of AI
+  controls:
+  - id: RSK-07
+    strength: direct
+  - id: STR-02
+    strength: partial
+  confidence: high
+- ref: HRS-01
+  label: Background checks for new staff
+  controls: []
+  note: 'out of scope: general personnel screening is an HR security practice, not specific to AI adoption; delegated to AICM
+    via the SEC bridge.'
+  confidence: high
+- ref: HRS-02
+  label: Acceptable use of organisational technology
+  controls:
+  - id: GOV-01
+    strength: partial
+  - id: TEC-01
+    strength: partial
+  note: AACF sets permitted uses and conditions for AI tools only; the general acceptable use policy for organisational assets
+    sits outside it.
+  confidence: high
+- ref: HRS-03
+  label: Clear workspaces of confidential material
+  controls: []
+  note: 'out of scope: general physical information security, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: HRS-04
+  label: Protect information when working remotely
+  controls: []
+  note: 'out of scope: general remote working security, not specific to AI adoption; delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: HRS-05
+  label: Return of assets when people leave
+  controls: []
+  note: 'out of scope: general HR and asset management procedure, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: HRS-06
+  label: Responsibilities when employment changes
+  controls: []
+  note: 'out of scope: general joiner, mover and leaver procedure, not specific to AI adoption; delegated to AICM via the
+    SEC bridge.'
+  confidence: high
+- ref: HRS-07
+  label: Signed agreement before system access
+  controls: []
+  note: 'out of scope: general employment and access onboarding practice, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: HRS-08
+  label: Policy adherence terms in employment contracts
+  controls: []
+  note: 'out of scope: general employment contract content, not specific to AI adoption; delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: HRS-09
+  label: Staff security and privacy responsibilities
+  controls: []
+  note: 'out of scope: general information security and privacy role definitions, delegated to AICM via the SEC bridge; AI
+    ownership roles are covered under GOV-05.'
+  confidence: high
+- ref: HRS-10
+  label: Confidentiality agreement requirements
+  controls: []
+  note: 'out of scope: general confidentiality agreements, not specific to AI adoption; delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: HRS-11
+  label: Security awareness programme for all staff
+  controls:
+  - id: PPL-01
+    strength: partial
+  note: PPL-01 puts AI security threats into the all staff baseline; the wider security awareness programme sits outside AACF.
+  confidence: high
+- ref: HRS-12
+  label: Training for staff handling sensitive data
+  controls:
+  - id: PPL-05
+    strength: partial
+  - id: PPL-01
+    strength: partial
+  - id: SEC-04
+    strength: partial
+  note: Role pathways and the literacy baseline cover AI risk and security duties, and SEC-04 tells all staff which information
+    may go into which AI tools; general training for all staff with access to sensitive data sits outside AACF.
+  confidence: high
+- ref: HRS-13
+  label: Staff aware of compliance responsibilities
+  controls:
+  - id: PPL-01
+    strength: partial
+  - id: GOV-01
+    strength: partial
+  note: Staff are taught the AI policy and it is communicated to all; awareness of wider legal and policy duties is outside
+    AACF.
+  confidence: high
+- ref: HRS-14
+  label: Role based AI training programme
+  controls:
+  - id: PPL-05
+    strength: direct
+  - id: PPL-04
+    strength: partial
+  - id: PPL-01
+    strength: partial
+  confidence: high
+- ref: HRS-15
+  label: Rules for staff use of AI
+  controls:
+  - id: GOV-01
+    strength: direct
+  - id: TEC-01
+    strength: partial
+  confidence: high
+- ref: IAM-01
+  label: Rules for who can access what
+  controls: []
+  note: 'out of scope: identity and access management policy, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-02
+  label: Policy for managing login credentials
+  controls: []
+  note: 'out of scope: credential management, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-03
+  label: Inventory of identities and their access
+  controls: []
+  note: 'out of scope: identity inventory mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-04
+  label: Separation of duties in system access
+  controls: []
+  note: 'out of scope: access control design principle, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-05
+  label: Least privilege for system access
+  controls:
+  - id: DAT-07
+    strength: partial
+  - id: TEC-04
+    strength: partial
+  note: AACF requires purpose limited access for AI systems, their users and agents; least privilege across information systems
+    generally is delegated to AICM via the SEC bridge.
+  confidence: high
+- ref: IAM-06
+  label: Authorised and recorded access provisioning
+  controls:
+  - id: DAT-07
+    strength: partial
+  - id: TEC-04
+    strength: partial
+  note: DAT-07 requires a request route with data owner approval for AI work, and TEC-04 requires the permissions AI systems
+    and agents hold on other systems to be approved; general provisioning mechanics are delegated to AICM via the SEC bridge.
+  confidence: high
+- ref: IAM-07
+  label: Timely removal or change of access
+  controls: []
+  note: 'out of scope: access revocation mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-08
+  label: Periodic access recertification
+  controls: []
+  note: 'out of scope: access review mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-09
+  label: Segregate privileged roles
+  controls: []
+  note: 'out of scope: privileged access mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-10
+  label: Time limited privileged access
+  controls: []
+  note: 'out of scope: privileged access mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-11
+  label: Customer say in high risk privileged access
+  controls: []
+  note: 'out of scope: provider privileged access arrangements, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-12
+  label: Unique identifiers for all identities
+  controls: []
+  note: 'out of scope: identity mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-13
+  label: Strong and multi factor authentication
+  controls: []
+  note: 'out of scope: authentication mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-14
+  label: Secure handling of credentials
+  controls: []
+  note: 'out of scope: credential management mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-15
+  label: Check access to data and functions is authorised
+  controls: []
+  note: 'out of scope: authorisation mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IAM-16
+  label: Need to know access in AI context
+  controls:
+  - id: DAT-07
+    strength: direct
+  - id: SEC-04
+    strength: partial
+  confidence: medium
+  confidence_note: a reviewer could see DAT-07 as partial because DAT-07.1 limits access for AI systems and their users only,
+    while the ask also covers knowledge across the organisation
+- ref: IAM-17
+  label: Authorised role for altering AI outputs
+  controls:
+  - id: RSK-07
+    strength: partial
+  note: RSK-07 states who may override AI outputs and with what authority; restricting output changes to authorised identities
+    is access control mechanics delegated to AICM.
+  confidence: high
+- ref: IAM-18
+  label: Limit agent tools to what the task needs
+  controls:
+  - id: TEC-04
+    strength: direct
+  confidence: high
+- ref: IPY-01
+  label: Rules for moving data and services
+  controls:
+  - id: TEC-04
+    strength: partial
+  - id: OPM-05
+    strength: partial
+  note: AACF requires supported, documented interfaces and an exit route covering data return; the interoperability and portability
+    policy itself is delegated to AICM.
+  confidence: medium
+  confidence_note: a reviewer could add OPM-04 for exit terms on data format and return (OPM-04.7) or DAT-07 for data shared
+    under agreements (DAT-07.3); partial rests on no control requiring a portability policy as such
+- ref: IPY-02
+  label: Programmatic data retrieval for customers
+  controls: []
+  note: 'out of scope: provider interface and portability mechanics, delegated to AICM.'
+  confidence: high
+- ref: IPY-03
+  label: Secure protocols for data import and export
+  controls: []
+  note: 'out of scope: cryptographic protocol detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: IPY-04
+  label: Contract terms for data access at exit
+  controls:
+  - id: OPM-04
+    strength: direct
+  - id: OPM-05
+    strength: partial
+  note: OPM-04 Level 3 exit terms cover data format, retention, return and deletion; OPM-05 keeps exit plans for critical
+    services.
+  confidence: high
+- ref: I&S-01
+  label: Rules for securing hosting platforms
+  controls: []
+  note: 'out of scope: infrastructure security policy, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: I&S-02
+  label: Plan and monitor resource capacity
+  controls:
+  - id: STR-06
+    strength: partial
+  - id: OPM-03
+    strength: partial
+  note: The roadmap names compute and storage capacity and running costs have usage limits; ongoing capacity monitoring against
+    required performance is not required.
+  confidence: medium
+  confidence_note: a reviewer could see OPM-03 as cost control rather than capacity and leave the item to the baseline as
+    IT operations; partial rests on STR-06.5 naming the compute and storage that planned uses depend on
+- ref: I&S-03
+  label: Restrict and encrypt network communications
+  controls: []
+  note: 'out of scope: network security, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: I&S-04
+  label: Harden hosts and control planes
+  controls: []
+  note: 'out of scope: infrastructure hardening, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: I&S-05
+  label: Separate live and non-live environments
+  controls:
+  - id: DAT-07
+    strength: partial
+  - id: TEC-01
+    strength: partial
+  - id: POR-06
+    strength: partial
+  note: DAT-07 lets live personal or sensitive data into development, test or experiments only with the data owner's approval
+    and minimised or protected; TEC-01 lists the build, test and run environments and POR-06 sets data rules for experiments.
+    Keeping environments apart is left to AICM via the SEC bridge.
+  confidence: medium
+  confidence_note: a reviewer could see DAT-07 as direct for the data half through DAT-07.5 and DAT-07.6; partial rests on
+    no control requiring live and development environments to be kept apart
+- ref: I&S-06
+  label: Segment tenant access
+  controls: []
+  note: 'out of scope: multi-tenant segmentation, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: I&S-07
+  label: Encrypted channels for hosting migrations
+  controls: []
+  note: 'out of scope: migration transport security, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: I&S-08
+  label: Identify and document high risk environments
+  controls: []
+  note: 'out of scope: network architecture documentation, delegated to AICM via the SEC bridge.'
+  confidence: medium
+  confidence_note: a reviewer could see TEC-03.1, which sets hosting rules for each class of data, as partial cover; out of
+    scope rests on the item being classification of network zones
+- ref: I&S-09
+  label: Defend against network attacks
+  controls: []
+  note: 'out of scope: network defence, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: LOG-01
+  label: Policy for logging and monitoring
+  controls:
+  - id: MON-02
+    strength: partial
+  - id: SEC-01
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: MON-02 requires event logging and monitoring of every live use, SEC-01 brings AI into security monitoring and DAT-06
+    sets log retention. A general logging and monitoring policy with its review cycle is IT security detail left to the baseline.
+  confidence: high
+- ref: LOG-02
+  label: Audit logs kept secure and retained
+  controls:
+  - id: DAT-06
+    strength: partial
+  note: DAT-06 sets retention for AI system logs at least as long as the law requires. Securing the logs themselves is security
+    infrastructure detail left to the baseline.
+  confidence: high
+- ref: LOG-03
+  label: Security events monitored with alerts raised
+  controls:
+  - id: SEC-01
+    strength: partial
+  - id: MON-02
+    strength: partial
+  note: SEC-01 Level 3 puts every live use within security monitoring with logs able to detect AI-specific attacks; MON-02
+    names people who respond when thresholds are crossed. Alert generation to responsible stakeholders for security events,
+    and coverage of the wider infrastructure, are left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could see SEC-01 as direct for AI services through SEC-01.4; partial rests on alerting and the
+    wider infrastructure not being named
+- ref: LOG-04
+  label: Restricted and recorded access to audit logs
+  controls: []
+  note: 'out of scope: access control over audit logs is security infrastructure detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: LOG-05
+  label: Log correlation, anomaly detection and response
+  controls:
+  - id: SEC-01
+    strength: partial
+  - id: SEC-05
+    strength: partial
+  note: SEC-01 requires logs that support detecting and investigating AI-specific attacks and SEC-05 handles what is found.
+    Correlation tooling and the anomaly review process are security operations detail left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could add MON-02 for misuse and unexpected behaviour watched against thresholds with named responders
+    (MON-02.1, MON-02.3); partial rests on no control requiring log correlation
+- ref: LOG-06
+  label: Single reliable time source
+  controls: []
+  note: 'out of scope: clock synchronisation is IT infrastructure detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: LOG-07
+  label: Defined and reviewed logging scope
+  controls:
+  - id: SEC-01
+    strength: partial
+  - id: MON-02
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: SEC-01 sets log depth by risk, MON-02 enables event logging and DAT-06 says what AI records are kept. No control requires
+    a documented scope of logged events reviewed on a cycle or when threats change.
+  confidence: high
+- ref: LOG-08
+  label: Sensitive data removed from logs
+  controls:
+  - id: SEC-04
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: SEC-04 protects sensitive information in prompts and outputs with technical measures and DAT-06 classifies logged
+    AI records. Detecting and scrubbing or tokenising sensitive data held in logs is not named.
+  confidence: medium
+  confidence_note: a reviewer could see SEC-04 as too thin a link, since SEC-04.3 governs what goes into tools rather than
+    what sits in logs; partial rests on DAT-06.1 classifying the records kept
+- ref: LOG-09
+  label: Audit records with security content
+  controls:
+  - id: SEC-01
+    strength: partial
+  - id: MON-02
+    strength: partial
+  note: SEC-01 requires logs that support investigating AI-specific attacks and MON-02 requires event logging in use. The
+    content of general security audit records is left to the baseline.
+  confidence: high
+- ref: LOG-10
+  label: Audit records protected from tampering
+  controls: []
+  note: 'out of scope: protecting audit records from change and deletion is log storage detail, delegated to AICM via the
+    SEC bridge.'
+  confidence: high
+- ref: LOG-11
+  label: Oversight of cryptographic operations
+  controls: []
+  note: 'out of scope: monitoring of encryption and key management operations is security infrastructure detail, delegated
+    to AICM via the SEC bridge.'
+  confidence: high
+- ref: LOG-12
+  label: Key lifecycle events logged
+  controls: []
+  note: 'out of scope: cryptographic key lifecycle logging is security infrastructure detail, delegated to AICM via the SEC
+    bridge.'
+  confidence: high
+- ref: LOG-13
+  label: Physical access logged and audited
+  controls: []
+  note: 'out of scope: physical access control is facilities security, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: LOG-14
+  label: Monitoring failures reported promptly
+  controls: []
+  note: 'out of scope: failure alerting for the monitoring platform itself is IT operations detail, delegated to AICM via
+    the SEC bridge.'
+  confidence: high
+- ref: LOG-15
+  label: AI inputs logged for usage audit
+  controls:
+  - id: MON-02
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: MON-02 requires event logging and misuse monitoring while in use and DAT-06 sets how inputs and prompts are kept and
+    retrieved. Neither requires input content and metadata to be captured so that use of the model can be audited and reported.
+  confidence: medium
+  confidence_note: a reviewer could see MON-02.2 with DAT-06.1 as direct, since logging is on in use and inputs are kept retrievable;
+    partial rests on no requirement to capture every input for usage reporting
+- ref: LOG-16
+  label: AI outputs logged for usage audit
+  controls:
+  - id: MON-02
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: MON-02 monitors outputs for accuracy, misuse and sensitive data and DAT-06 sets how outputs are kept and retrieved.
+    Neither requires output content and metadata to be captured so that use of the model can be audited and reported.
+  confidence: medium
+  confidence_note: a reviewer could see MON-02.2 with DAT-06.1 as direct, since logging is on in use and outputs are kept
+    retrievable; partial rests on no requirement to capture every output for usage reporting
+- ref: MDS-01
+  label: Training pipeline secured and kept current
+  controls:
+  - id: SEC-02
+    strength: partial
+  - id: DAT-08
+    strength: partial
+  - id: TEC-01
+    strength: partial
+  - id: SEC-03
+    strength: partial
+  note: SEC-02 assesses threats such as poisoned training data, DAT-08 records data sources and preparation, TEC-01 gives
+    build environments an owner and SEC-03 checks external data and components. No control requires the training pipeline
+    itself to be secured and its measures updated as threats change.
+  confidence: medium
+  confidence_note: a reviewer could add SEC-01, whose baseline applies to every use before go-live (SEC-01.3); partial rests
+    on no control naming the training pipeline
+- ref: MDS-02
+  label: Model artefacts scanned at each handover
+  controls:
+  - id: SEC-03
+    strength: partial
+  - id: TEC-05
+    strength: partial
+  note: SEC-03 assesses every external model before use and TEC-05 releases models through a controlled, approved process.
+    Scanning model artefacts for embedded attacks at each lifecycle step and internal handover is not required and is left
+    to the baseline.
+  confidence: high
+- ref: MDS-03
+  label: Process for model documentation
+  controls:
+  - id: TEC-05
+    strength: direct
+  note: TEC-05 Level 3 requires documentation for every model version, suited to users, operators and regulators, kept through
+    the controlled release process.
+  confidence: high
+- ref: MDS-04
+  label: Minimum content for model documentation
+  controls:
+  - id: TEC-05
+    strength: direct
+  - id: DAT-08
+    strength: partial
+  note: 'TEC-05 Level 3 sets the content: intended purpose and users, how it works, inputs and outputs, known limitations
+    and where it must not be used. DAT-08 links training and test data to each model.'
+  confidence: high
+- ref: MDS-05
+  label: Model documentation checked against model
+  controls:
+  - id: TEC-05
+    strength: direct
+  - id: MON-05
+    strength: partial
+  note: TEC-05 Level 3 checks documentation against the released version as part of release approval; MON-05 independent reviews,
+    also run on material change, give a further check.
+  confidence: medium
+  confidence_note: a reviewer could see MON-05 as too general to count; direct rests on TEC-05.6
+- ref: MDS-06
+  label: Adversarial threats assessed per model
+  controls:
+  - id: SEC-02
+    strength: direct
+  note: SEC-02 Level 3 requires a defined approach to AI-specific threats for every use of AI, with findings recorded and
+    acted on.
+  confidence: medium
+  confidence_note: a reviewer could see threat modelling per use as broader than analysis per model and rate it partial; direct
+    rests on SEC-02.1 and SEC-02.2
+- ref: MDS-07
+  label: Models hardened against identified attacks
+  controls:
+  - id: SEC-02
+    strength: partial
+  - id: SEC-06
+    strength: partial
+  note: SEC-02 requires threat findings to be acted on and SEC-06 security tests against the threat model. The hardening techniques
+    themselves are technical detail left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could add TEC-06 or OPM-06 for robustness set at design and tested before release (OPM-06.6,
+    TEC-06.1); partial rests on SEC-02.5 and SEC-06.1
+- ref: MDS-08
+  label: Model checkpoints checked for tampering
+  controls:
+  - id: TEC-05
+    strength: partial
+  - id: SEC-03
+    strength: partial
+  note: TEC-05 versions models with controlled release and rollback to a known good version, and SEC-03 checks external models
+    before use. No control requires released models to be integrity checked so unauthorised change is detected, including
+    after a change of hands.
+  confidence: high
+- ref: MDS-09
+  label: Model origin verified on transfer or load
+  controls:
+  - id: SEC-03
+    strength: partial
+  - id: TEC-05
+    strength: partial
+  note: SEC-03 records the source of external models and TEC-05 controls which version is released. Verifying a model's origin
+    and ownership whenever it is transferred or loaded is not required; the signing mechanism is baseline detail.
+  confidence: high
+- ref: MDS-10
+  label: Model performance monitored for shifts
+  controls:
+  - id: MON-02
+    strength: direct
+  - id: MON-01
+    strength: partial
+  note: MON-02 Level 3 monitors every live use for accuracy, drift and unexpected behaviour against thresholds, with named
+    responders, against the baselines MON-01 sets.
+  confidence: high
+- ref: MDS-11
+  label: Model and serving failure risk managed
+  controls:
+  - id: OPM-09
+    strength: direct
+  - id: RSK-02
+    strength: partial
+  - id: OPM-07
+    strength: partial
+  note: OPM-09 Level 3 requires a documented, tested fallback or safe stop for unavailability, degradation and wrong output;
+    RSK-02 assesses the risk and OPM-07 manages problems in hosting and model changes.
+  confidence: medium
+  confidence_note: a reviewer could see OPM-09 as continuity of the service rather than mitigation of model and serving failure
+    and rate it partial; direct rests on OPM-09.1, OPM-09.2 and OPM-09.4
+- ref: MDS-12
+  label: Risk of open models assessed and tracked
+  controls:
+  - id: SEC-03
+    strength: direct
+  - id: RSK-02
+    strength: partial
+  - id: TEC-07
+    strength: partial
+  note: SEC-03 Level 3 assesses every external model before use, including open models, reassesses at set intervals and on
+    disclosed vulnerabilities, and tracks those vulnerabilities to mitigation; TEC-07 tracks model dependencies.
+  confidence: high
+- ref: MDS-13
+  label: Safe model serialisation formats
+  controls: []
+  note: 'out of scope: model file and serialisation format choice is technical model security detail, delegated to AICM via
+    the SEC bridge.'
+  confidence: medium
+  confidence_note: a reviewer could see SEC-03.1, which security checks every external model before use, as partial cover;
+    out of scope rests on file format choice being engineering detail
+- ref: SEF-01
+  label: Security incident, discovery and forensics policy
+  controls:
+  - id: SEC-05
+    strength: partial
+  - id: DAT-06
+    strength: partial
+  note: SEC-05 builds AI scenarios into security incident procedures and DAT-06 keeps AI records retrievable. The general
+    incident policy, e-discovery and forensics are left to the baseline.
+  confidence: high
+- ref: SEF-02
+  label: Timely security incident handling policy
+  controls:
+  - id: SEC-05
+    strength: partial
+  note: SEC-05 requires AI playbooks, trained responders and containment for each AI service. Timeliness targets and the general
+    incident management policy are left to the baseline.
+  confidence: high
+- ref: SEF-03
+  label: Incident response plan with communications
+  controls:
+  - id: SEC-05
+    strength: partial
+  - id: MON-04
+    strength: partial
+  - id: MON-09
+    strength: partial
+  note: SEC-05 playbooks set notification to regulators, customers and affected parties and support for affected users; MON-04
+    covers non-security incidents and MON-09 plans how suppliers, regulators and affected people are told of serious ones.
+    Telling internal teams and supply chain partners who may be affected is not explicit.
+  confidence: medium
+  confidence_note: a reviewer could read MON-09.3 and SEC-05.8 as covering notice to supply chain partners; partial rests
+    on telling internal teams being unstated
+- ref: SEF-04
+  label: Incident response plans exercised
+  controls:
+  - id: SEC-05
+    strength: direct
+  note: SEC-05 Level 3 requires AI scenarios to be exercised on a set cycle.
+  confidence: medium
+  confidence_note: a reviewer could see partial, as SEC-05.5 exercises AI scenarios on a set cycle but not on significant
+    change; direct rests on the AI playbooks being the plan in scope
+- ref: SEF-05
+  label: Security incident metrics reported
+  controls:
+  - id: MON-08
+    strength: partial
+  - id: SEC-05
+    strength: partial
+  note: MON-08 reports incidents to leadership on a set cycle. No control sets security incident metrics to be defined and
+    monitored.
+  confidence: medium
+  confidence_note: a reviewer could drop SEC-05, which has no criterion on incident measures, or call the item a gap; partial
+    rests on MON-08.1 reporting incidents alone
+- ref: SEF-06
+  label: Security events triaged
+  controls:
+  - id: SEC-05
+    strength: partial
+  - id: MON-04
+    strength: partial
+  - id: SEC-01
+    strength: partial
+  note: SEC-01 monitors AI uses, MON-04 triages non-security incidents with a link to security handling and SEC-05 handles
+    AI security incidents. The security event triage process is left to the baseline.
+  confidence: high
+- ref: SEF-07
+  label: Response by category and severity
+  controls:
+  - id: SEC-05
+    strength: partial
+  note: SEC-05 requires AI playbooks, containment and exercises. Incident categories and severity levels driving response
+    times are left to the baseline.
+  confidence: high
+- ref: SEF-08
+  label: Security breaches notified as required
+  controls:
+  - id: SEC-05
+    strength: direct
+  - id: MON-09
+    strength: partial
+  - id: RSK-04
+    strength: partial
+  note: SEC-05 Level 3 sets notification routes and deadlines for security breaches, including AI supply chain breaches, to
+    regulators, customers and affected parties as law and agreements require; RSK-04 records reporting duties and MON-09 does
+    the same for serious non-security incidents.
+  confidence: high
+- ref: SEF-09
+  label: Incident records kept and analysed
+  controls:
+  - id: MON-04
+    strength: partial
+  - id: SEC-05
+    strength: partial
+  - id: CUL-05
+    strength: partial
+  note: MON-04 investigates and learns from non-security incidents and CUL-05 shares lessons. No control requires a secure
+    record of AI security incidents reviewed for patterns and root causes with corrective action.
+  confidence: medium
+  confidence_note: a reviewer could question SEC-05, which sets no record keeping or review of incidents; partial rests on
+    MON-04.1 investigation and CUL-05.2 recorded lessons
+- ref: SEF-10
+  label: Contacts for authorities kept current
+  controls:
+  - id: RSK-04
+    strength: partial
+  note: RSK-04 names an owner for contact with regulators for each use. Contacts for law enforcement and other authorities,
+    reviewed on a cycle, are left to the baseline.
+  confidence: high
+- ref: STA-01
+  label: Managing risk from suppliers of AI
+  controls:
+  - id: RSK-09
+    strength: direct
+  - id: SEC-03
+    strength: partial
+  - id: OPM-04
+    strength: partial
+  note: RSK-09 Level 3 is a standard due diligence process for AI from others, feeding each risk assessment and reassessed
+    at intervals; SEC-03 adds security assessment and OPM-04 contract terms.
+  confidence: medium
+  confidence_note: a reviewer could see RSK-09 as partial, since RSK-09.6 reassesses supplier risk but not the due diligence
+    procedure itself; direct rests on RSK-09.1 being a standing process
+- ref: STA-02
+  label: Shared security responsibility policy
+  controls:
+  - id: SEC-03
+    strength: direct
+  - id: OPM-04
+    strength: partial
+  note: SEC-03 Level 3 documents the split of security responsibilities with each AI provider, as part of a defined supply
+    chain process, and reviews it on significant change and at set intervals; OPM-04 carries the split into contracts.
+  confidence: high
+- ref: STA-03
+  label: Shared responsibilities applied across suppliers
+  controls:
+  - id: SEC-03
+    strength: partial
+  - id: OPM-04
+    strength: partial
+  note: SEC-03 documents and manages the responsibility split for every AI service obtained from others and OPM-04 writes
+    it into contracts. Neither requires the split to be carried down to providers' own suppliers.
+  confidence: high
+- ref: STA-04
+  label: Responsibility guidance given to customers
+  controls:
+  - id: SEC-03
+    strength: direct
+  - id: SEC-05
+    strength: partial
+  - id: TEC-05
+    strength: partial
+  note: SEC-03 Level 3 requires the organisation, where it provides AI to others, to tell them which security responsibilities
+    they hold; SEC-05 sets out support in agreements and TEC-05 gives users documentation.
+  confidence: medium
+  confidence_note: a reviewer could see SEC-03 as partial, as SEC-03.6 tells customers their own share but not how it applies
+    further down the supply chain
+- ref: STA-05
+  label: Ownership of each control delineated
+  controls:
+  - id: SEC-03
+    strength: partial
+  note: SEC-03 records who holds which security responsibilities for each AI service. Allocating every individual AICM control
+    between the parties is baseline detail left to the adopted security baseline (SEC-01).
+  confidence: high
+- ref: STA-06
+  label: Responsibility documentation reviewed
+  controls:
+  - id: SEC-03
+    strength: direct
+  note: SEC-03 Level 3 reviews the documented responsibility split on significant change and at set intervals.
+  confidence: high
+- ref: STA-07
+  label: Own share of responsibilities implemented
+  controls:
+  - id: SEC-03
+    strength: direct
+  - id: MON-05
+    strength: partial
+  note: SEC-03 Level 3 requires the organisation's own share of each AI service's security responsibilities to be implemented
+    and checked; MON-05 independent review adds assurance.
+  confidence: high
+- ref: STA-08
+  label: Inventory of supply chain relationships
+  controls:
+  - id: GOV-06
+    strength: direct
+  - id: OPM-05
+    strength: partial
+  - id: TEC-07
+    strength: partial
+  note: GOV-06 Level 3 records the supplier or source of each use and its components, linked to models and data sets, giving
+    a maintained list of AI supply relationships; OPM-05 gives each supplier an owner.
+  confidence: medium
+  confidence_note: a reviewer could see GOV-06 as partial, as GOV-06.4 records suppliers against each use rather than keeping
+    a list of supply relationships in its own right
+- ref: STA-09
+  label: Bill of materials for AI services
+  controls:
+  - id: TEC-07
+    strength: direct
+  - id: GOV-06
+    strength: partial
+  - id: DAT-08
+    strength: partial
+  - id: SEC-03
+    strength: partial
+  note: TEC-07 Level 3 keeps a bill of materials (models, data sets, libraries, services, suppliers, platforms) for every
+    AI service, reviewed on a set cycle and on significant change.
+  confidence: high
+- ref: STA-10
+  label: Supply chain risk reviewed periodically
+  controls:
+  - id: RSK-09
+    strength: direct
+  - id: TEC-07
+    strength: partial
+  note: RSK-09 Level 3 reassesses supplier AI risk on significant change and at set intervals; TEC-07 records concentration
+    on a single supplier as a dependency risk.
+  confidence: high
+- ref: STA-11
+  label: Required terms in service agreements
+  controls:
+  - id: OPM-04
+    strength: direct
+  - id: OPM-05
+    strength: partial
+  - id: SEC-03
+    strength: partial
+  note: OPM-04 Level 3 terms cover data use and rights, model change notice, security requirements and the responsibility
+    split, incident notification, access to logs, audit rights or accepted assurance, resilience and exit with data format
+    and return; scope of service is inherent in any agreement.
+  confidence: medium
+  confidence_note: a reviewer could see OPM-04 as partial, as change management goes only as far as model change notice in
+    OPM-04.4 and privacy and service location are not named
+- ref: STA-12
+  label: Supplier agreements reviewed periodically
+  controls:
+  - id: OPM-05
+    strength: partial
+  - id: RSK-09
+    strength: partial
+  note: OPM-05 reviews supplier performance on a cycle and RSK-09 reassesses supplier risk. Reviewing the agreements themselves
+    on a cycle or on significant change is not required.
+  confidence: high
+- ref: STA-13
+  label: Internal checks on supplier conformance
+  controls:
+  - id: GOV-08
+    strength: partial
+  - id: OPM-05
+    strength: partial
+  - id: MON-05
+    strength: partial
+  note: GOV-08 checks policy compliance on a defined basis, OPM-05 reviews supplier performance against agreed measures and
+    MON-05 gives independent assurance. An assessment of the effectiveness of supply chain standards and service level activity
+    is not explicit.
+  confidence: high
+- ref: STA-14
+  label: Providers bound to organisational requirements
+  controls:
+  - id: SEC-03
+    strength: partial
+  - id: OPM-04
+    strength: partial
+  - id: OPM-05
+    strength: partial
+  note: OPM-04 binds each provider to security, audit, data and resilience terms, OPM-05 holds suppliers to agreed performance
+    measures and SEC-03 sets supplier expectations. Personnel requirements and their flow down to providers' own suppliers
+    are not covered.
+  confidence: high
+- ref: STA-15
+  label: Provider governance reviewed periodically
+  controls:
+  - id: RSK-09
+    strength: partial
+  note: RSK-09 due diligence covers assurance offered and is repeated at set intervals. Review of providers' IT governance
+    policies is not named.
+  confidence: high
+- ref: STA-16
+  label: Risk based supplier security assessment
+  controls:
+  - id: SEC-03
+    strength: direct
+  - id: RSK-09
+    strength: partial
+  note: SEC-03 Level 3 assesses the security of every external model, data set and component before use; RSK-09 feeds the
+    result into each risk assessment.
+  confidence: high
+- ref: TVM-01
+  label: Rules for finding and fixing flaws
+  controls:
+  - id: SEC-05
+    strength: partial
+  - id: SEC-03
+    strength: partial
+  note: SEC-05 requires a published vulnerability disclosure route for AI services feeding incident handling, and SEC-03 reassesses
+    external models and components when vulnerabilities are disclosed and tracks them to mitigation. The wider policy for
+    finding and prioritising remediation of vulnerabilities is left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could add SEC-02 for the threat half of the item; partial rests on SEC-05.7 and SEC-03.8 covering
+    AI services and components only
+- ref: TVM-02
+  label: Protection from malware and malicious instructions
+  controls:
+  - id: SEC-02
+    strength: partial
+  - id: TEC-02
+    strength: partial
+  - id: SEC-06
+    strength: partial
+  note: SEC-02 assesses AI-specific threats including hidden instructions, TEC-02 builds input and output guardrails into
+    reference patterns and SEC-06 tests attempts to bypass safeguards. Malware protection, and a policy for malicious instructions
+    as such, are left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could see more cover from TEC-02.5 input guardrails against injected instructions; partial rests
+    on malware protection and a policy as such being absent
+- ref: TVM-03
+  label: Monthly vulnerability detection
+  controls: []
+  note: 'out of scope: vulnerability scanning cadence is tooling detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: TVM-04
+  label: Analysing threats to AI services
+  controls:
+  - id: SEC-02
+    strength: direct
+  note: SEC-02 Level 3 requires a defined threat modelling approach covering AI-specific threats for every use, with findings
+    recorded and acted on.
+  confidence: high
+- ref: TVM-05
+  label: Detection signatures kept up to date
+  controls: []
+  note: 'out of scope: update cadence for detection tools and indicators is security operations detail, delegated to AICM
+    via the SEC bridge.'
+  confidence: high
+- ref: TVM-06
+  label: Third party library updates tracked
+  controls:
+  - id: SEC-03
+    strength: partial
+  - id: TEC-07
+    strength: partial
+  note: SEC-03 reassesses external components when vulnerabilities are disclosed and tracks them to mitigation, and TEC-07
+    keeps a bill of materials. Identifying available updates for each third party library is patching detail left to the baseline.
+  confidence: high
+- ref: TVM-07
+  label: Independent penetration testing
+  controls:
+  - id: SEC-06
+    strength: partial
+  note: SEC-06 requires security testing against the threat model before release, independent of the build team for higher-risk
+    uses. Periodic penetration testing by independent third parties is not required.
+  confidence: high
+- ref: TVM-08
+  label: Scheduled and emergency remediation
+  controls: []
+  note: 'out of scope: vulnerability remediation scheduling is patching detail, delegated to AICM via the SEC bridge.'
+  confidence: medium
+  confidence_note: a reviewer could map SEC-03 as partial through SEC-03.8, which tracks disclosed vulnerabilities in external
+    AI components to mitigation; out of scope rests on scheduling being patching detail
+- ref: TVM-09
+  label: Vulnerability remediation prioritised by risk
+  controls: []
+  note: 'out of scope: vulnerability prioritisation frameworks are security operations detail, delegated to AICM via the SEC
+    bridge.'
+  confidence: high
+- ref: TVM-10
+  label: Threats prioritised by recognised framework
+  controls:
+  - id: SEC-02
+    strength: partial
+  - id: RSK-02
+    strength: partial
+  note: SEC-02 threat modelling is proportionate to risk and RSK-02 records treatment with reasons. Use of an industry recognised
+    framework to prioritise threats is left to the baseline.
+  confidence: high
+- ref: TVM-11
+  label: Vulnerability work tracked and reported
+  controls:
+  - id: SEC-03
+    strength: partial
+  note: SEC-03 tracks disclosed vulnerabilities in external models and components through to mitigation. Tracking for the
+    wider estate and reporting to stakeholders are left to the baseline.
+  confidence: medium
+  confidence_note: a reviewer could keep this out of scope as security operations detail; partial rests on SEC-03.8 alone
+- ref: TVM-12
+  label: Measures of how well flaws are fixed
+  controls: []
+  note: 'out of scope: vulnerability metrics are security operations detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: TVM-13
+  label: Guardrails applied and re-evaluated
+  controls:
+  - id: TEC-02
+    strength: direct
+  - id: SEC-06
+    strength: partial
+  - id: TEC-04
+    strength: partial
+  - id: MON-02
+    strength: partial
+  - id: RSK-09
+    strength: partial
+  note: TEC-02 Level 3 patterns build in input and output guardrails proportionate to risk, re-evaluated when obligations
+    or the risk assessment change; SEC-06 tests whether the safeguards can be bypassed.
+  confidence: high
+- ref: UEM-01
+  label: Rules for user devices
+  controls: []
+  note: 'out of scope: endpoint management policy, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-02
+  label: Approved applications for endpoints
+  controls:
+  - id: TEC-01
+    strength: partial
+  - id: TEC-08
+    strength: partial
+  note: TEC-01 keeps a list of approved AI tools with permitted uses and data, and TEC-08 steers people away from unapproved
+    ones. Approved applications and app stores for endpoints generally are left to the baseline.
+  confidence: high
+- ref: UEM-03
+  label: Endpoint compatibility validated
+  controls: []
+  note: 'out of scope: endpoint compatibility testing is endpoint management detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-04
+  label: Inventory of endpoints
+  controls: []
+  note: 'out of scope: endpoint inventory is endpoint management detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-05
+  label: Endpoint controls enforced
+  controls: []
+  note: 'out of scope: endpoint management mechanics, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-06
+  label: Automatic screen lock
+  controls: []
+  note: 'out of scope: endpoint configuration detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-07
+  label: Endpoint changes through change control
+  controls: []
+  note: 'out of scope: endpoint patching and change detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-08
+  label: Endpoint storage encrypted
+  controls: []
+  note: 'out of scope: endpoint configuration detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-09
+  label: Endpoint anti-malware
+  controls: []
+  note: 'out of scope: endpoint configuration detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-10
+  label: Endpoint software firewall
+  controls: []
+  note: 'out of scope: endpoint configuration detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-11
+  label: Endpoint data loss prevention
+  controls:
+  - id: SEC-04
+    strength: partial
+  - id: TEC-08
+    strength: partial
+  note: SEC-04 backs information rules for AI tools with technical measures and TEC-08 detects unapproved AI tool use. Endpoint
+    data loss prevention configuration is left to the baseline.
+  confidence: high
+- ref: UEM-12
+  label: Remote location of mobile devices
+  controls: []
+  note: 'out of scope: mobile device management detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-13
+  label: Remote wipe of company data
+  controls: []
+  note: 'out of scope: mobile device management detail, delegated to AICM via the SEC bridge.'
+  confidence: high
+- ref: UEM-14
+  label: Security of third party endpoints
+  controls: []
+  note: 'out of scope: third party endpoint posture is endpoint management detail, delegated to AICM via the SEC bridge.'
+  confidence: high

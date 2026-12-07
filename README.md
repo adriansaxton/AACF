@@ -37,6 +37,7 @@ https://aacf.adriansaxton.com
   - NIST AI RMF 1.0
   - NIST AI 600-1
   - EU AI Act
+  - CSA AI Controls Matrix (AICM) v1.1.1
   - GDS AI Playbook
   - Algorithmic Transparency Recording Standard
   - AI Cyber Security Code of Practice
@@ -130,7 +131,7 @@ changes were made, and distribute your contributions under the same licence. The
 ([LICENSE-CODE](LICENSE-CODE)). The AACF name, logo and website design are not covered by these licences; see
 NOTICE.md.
 
-Suggested credit: "AI Adoption Controls Framework (AACF) v1.2.1 by Adrian Saxton, https://github.com/adriansaxton/AACF, licensed under
+Suggested credit: "AI Adoption Controls Framework (AACF) v1.3.0 by Adrian Saxton, https://github.com/adriansaxton/AACF, licensed under
 CC BY-SA 4.0."
 
-Version 1.2.1. Copyright 2026 Adrian Saxton.
+Version 1.3.0. Copyright 2026 Adrian Saxton.

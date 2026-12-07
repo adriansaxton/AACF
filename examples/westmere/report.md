@@ -1,6 +1,6 @@
 # AI adoption assessment: Westmere Standards Agency (fictional)
 
-Assessed against AI Adoption Controls Framework version 1.2.1. Report generated from `westmere-assessment.xlsx`; results are recomputed from the levels and targets entered. This is a framework assessment, not a certification or legal compliance opinion.
+Assessed against AI Adoption Controls Framework version 1.3.0. Report generated from `westmere-assessment.xlsx`; results are recomputed from the levels and targets entered. This is a framework assessment, not a certification or legal compliance opinion.
 
 | | |
 |---|---|
@@ -59,6 +59,7 @@ For each standard selected on the Profile sheet, an item's foundation is in plac
 | NIST AI RMF 1.0 | 72 | 0 | 46 | 1 | 25 | 0 |
 | NIST AI 600-1 | 12 | 0 | 9 | 0 | 3 | 0 |
 | EU AI Act | 31 | 0 | 17 | 0 | 13 | 1 |
+| CSA AI Controls Matrix (AICM) v1.1.1 | 247 | 4 | 62 | 0 | 80 | 101 |
 | GDS AI Playbook | 10 | 0 | 10 | 0 | 0 | 0 |
 | Algorithmic Transparency Recording Standard | 14 | 0 | 9 | 0 | 5 | 0 |
 | AI Cyber Security Code of Practice | 51 | 2 | 31 | 0 | 18 | 0 |
@@ -204,6 +205,73 @@ For each standard selected on the Profile sheet, an item's foundation is in plac
 | Art 50(4) | As deployer, disclose deep fakes and AI generated text published to inform the public | GOV-10 (now 2) |
 | Art 73 | Report serious incidents to the authorities within the legal deadlines where the deployer must do so | MON-09 (now 1) |
 | Art 86 | Give affected people a clear explanation of the AI's role and the main elements of a high-risk decision | RSK-08 (now 1) |
+
+### CSA AI Controls Matrix (AICM) v1.1.1: not yet in place (62)
+
+| Ref | Item | Controls to lift |
+|---|---|---|
+| A&A-02 | Regular independent audit against recognised standards | MON-05 (now 2) |
+| A&A-03 | Audits planned by risk and triggered by change | MON-05 (now 2) |
+| A&A-04 | Checking compliance with applicable obligations and standards | MON-05 (now 2) |
+| A&A-06 | Corrective action plans for audit findings | MON-05 (now 2) |
+| AIS-05 | Security testing and acceptance before each release | SEC-06 (now 1) |
+| AIS-11 | Limits on what AI agents can reach | TEC-04 (now 2) |
+| BCR-02 | Impact analysis of disruption to set recovery criteria | OPM-09 (now 1) |
+| BCR-03 | Strategies to limit disruption and speed recovery | OPM-09 (now 1) |
+| BCR-04 | Approved continuity plan built on that strategy | OPM-09 (now 1) |
+| BCR-06 | Regular testing of continuity plans | OPM-09 (now 1) |
+| BCR-07 | Stakeholder communication during disruption | OPM-09 (now 1) |
+| CCC-02 | Approval, testing and release standards for changes | TEC-05 (now 2), TEC-06 (now 2) |
+| CCC-03 | Operating a change procedure for assets | OPM-07 (now 2) |
+| CCC-04 | Only authorised additions, updates and removals | GOV-03 (now 2) |
+| CCC-09 | Rolling back to a known good state | TEC-05 (now 2) |
+| DSP-03 | Inventory of sensitive and personal data | DAT-04 (now 2) |
+| DSP-07 | Security built in from the design stage | OPM-06 (now 2) |
+| DSP-08 | Privacy built in and set by default | OPM-06 (now 2) |
+| DSP-09 | Assess privacy risk before processing personal data | RSK-03 (now 2) |
+| DSP-11 | Handle data subject rights requests | DAT-05 (now 2) |
+| DSP-12 | Process personal data only for stated purposes | DAT-05 (now 2) |
+| DSP-16 | Retention, archiving and deletion rules | DAT-06 (now 2) |
+| DSP-20 | Trace data sources and disclose them as required | DAT-08 (now 2) |
+| DSP-22 | Privacy enhancing techniques for training data | DAT-05 (now 2) |
+| DSP-24 | Training data relevant to intended use | DAT-03 (now 2) |
+| GRC-01 | Leadership backed AI governance policy | GOV-01 (now 2) |
+| GRC-02 | Formal AI risk management programme | RSK-02 (now 2) |
+| GRC-04 | Approved route for policy exceptions | GOV-08 (now 0) |
+| GRC-06 | Roles for running governance programmes | GOV-02 (now 2) |
+| GRC-07 | Register of applicable legal and regulatory duties | RSK-04 (now 2) |
+| GRC-08 | Contact with relevant interest groups | OPM-08 (now 1) |
+| GRC-09 | Usage rules for AI services the organisation offers | GOV-01 (now 2) |
+| GRC-10 | AI impact assessment through the lifecycle | RSK-03 (now 2) |
+| GRC-11 | Regular bias and fairness evaluation | RSK-06 (now 2) |
+| GRC-12 | Ethics review body for AI uses | RSK-05 (now 1) |
+| GRC-14 | Evaluate and report achieved explainability | TEC-06 (now 2) |
+| GRC-15 | Human oversight and control of AI | RSK-07 (now 2) |
+| HRS-14 | Role based AI training programme | PPL-05 (now 2) |
+| HRS-15 | Rules for staff use of AI | GOV-01 (now 2) |
+| IAM-18 | Limit agent tools to what the task needs | TEC-04 (now 2) |
+| IPY-04 | Contract terms for data access at exit | OPM-04 (now 2) |
+| MDS-03 | Process for model documentation | TEC-05 (now 2) |
+| MDS-04 | Minimum content for model documentation | TEC-05 (now 2) |
+| MDS-05 | Model documentation checked against model | TEC-05 (now 2) |
+| MDS-06 | Adversarial threats assessed per model | SEC-02 (now 2) |
+| MDS-10 | Model performance monitored for shifts | MON-02 (now 2) |
+| MDS-11 | Model and serving failure risk managed | OPM-09 (now 1) |
+| MDS-12 | Risk of open models assessed and tracked | SEC-03 (now 2) |
+| SEF-04 | Incident response plans exercised | SEC-05 (now 2) |
+| SEF-08 | Security breaches notified as required | SEC-05 (now 2) |
+| STA-01 | Managing risk from suppliers of AI | RSK-09 (now 2) |
+| STA-02 | Shared security responsibility policy | SEC-03 (now 2) |
+| STA-04 | Responsibility guidance given to customers | SEC-03 (now 2) |
+| STA-06 | Responsibility documentation reviewed | SEC-03 (now 2) |
+| STA-07 | Own share of responsibilities implemented | SEC-03 (now 2) |
+| STA-08 | Inventory of supply chain relationships | GOV-06 (now 1) |
+| STA-09 | Bill of materials for AI services | TEC-07 (now 2) |
+| STA-10 | Supply chain risk reviewed periodically | RSK-09 (now 2) |
+| STA-11 | Required terms in service agreements | OPM-04 (now 2) |
+| STA-16 | Risk based supplier security assessment | SEC-03 (now 2) |
+| TVM-04 | Analysing threats to AI services | SEC-02 (now 2) |
+| TVM-13 | Guardrails applied and re-evaluated | TEC-02 (now 1) |
 
 ### GDS AI Playbook: not yet in place (10)
 

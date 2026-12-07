@@ -7,6 +7,21 @@ From 12 November 2026 the website at https://aacf.adriansaxton.com is released s
 framework version. Versions 1.0.1, 1.1.1, 1.1.2 and 1.1.3 below changed only the website and repository; they are
 kept as published.
 
+## 1.3.0 (2026-12-07)
+
+New cross-reference; no change to controls or criteria.
+
+- **CSA AI Controls Matrix (AICM) v1.1.1** cross-referenced by control ID (247 controls in 18 domains): 66 met
+  directly by a control at Level 3, 80 in part, and 101 deliberately out of scope, where the AICM's security
+  and infrastructure detail sits below this framework's security domain, which is a bridge to specialist security
+  control sets. Every item carries a confidence rating.
+- Published with the Cloud Security Alliance's agreement, by control ID only. The short descriptions are the
+  author's own and no AICM text is reproduced. This is the author's mapping, not a CSA mapping, and it has not been
+  reviewed or endorsed by CSA. The AICM remains under CSA's copyright terms and is not covered by this framework's
+  licence; obtain it from the CSA.
+- **Data shape 1.1.0:** each source in `meta.sources` may now carry a `notice` with its attribution and terms (a new
+  optional field, so a minor schema change).
+
 ## 1.2.1 (2026-11-15)
 
 Data files only; no change to controls, criteria or cross-references.

@@ -111,7 +111,7 @@ framework or level.
 - **Status:** Out of scope by design.
 - **Why:** the security domain sets adoption-level objectives only. Detailed security controls for the AI supply
   chain, infrastructure and models are left to the CSA AI Controls Matrix and the UK AI Cyber Security Code of
-  Practice. A cross-reference to the AI Controls Matrix is not included in this release.
+  Practice. The cross-reference to the AI Controls Matrix (v1.1.1) marks this detail out of scope item by item.
 
 ### A10. Artefacts for each AI system
 

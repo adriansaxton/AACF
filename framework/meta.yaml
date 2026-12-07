@@ -6,9 +6,9 @@
 framework:
   name: AI Adoption Controls Framework
   short_name: AACF
-  version: 1.2.1
+  version: 1.3.0
   status: release
-  updated: 2026-11-15
+  updated: 2026-12-07
 
 # D0.5: 0 to 5 scale. Level 3 is the default "control met" line; an organisation
 # profile may set a different target per control. N/A is recorded with a reason,
@@ -83,7 +83,8 @@ sources:
   NISTRMF: {name: "NIST AI RMF 1.0", url: "https://www.nist.gov/itl/ai-risk-management-framework", layer: core, ref_pattern: '^(GOVERN|MAP|MEASURE|MANAGE) \d+\.\d+$'}   # subcategory IDs, verified from NIST AI 100-1 and the AI RMF Playbook CSV
   NIST600: {name: "NIST AI 600-1", url: "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence", layer: core, ref_pattern: '^R(1[0-2]|[1-9])$'}   # the 12 generative AI risks, numbered as in section 2
   EUAIA: {name: "EU AI Act", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", layer: core, ref_pattern: '^(Art(icle)?\.? ?\d+[a-z]?(\(\d+\))?|Annex [IVX]+)$'}
-  AICM: {name: "CSA AICM v1.1", url: "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1", layer: core, ref_pattern: '^[A-Z&]{2,4}-\d{2}$'}
+  AICM: {name: "CSA AI Controls Matrix (AICM) v1.1.1", url: "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1", layer: core, ref_pattern: '^[A-Z&]{2,4}-\d{2}$',
+         notice: "The CSA AI Controls Matrix (AICM) is the work of the Cloud Security Alliance (CSA). This cross-reference maps against AICM v1.1.1 by control ID only; the short descriptions are the author's own and no AICM text is reproduced. It is the author's mapping, not a CSA mapping, and has not been reviewed or endorsed by CSA, which publishes its own official mappings. The AICM remains under CSA's copyright terms and is not covered by this framework's licence. Obtain the AICM from the CSA: https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1"}
   GDSPB: {name: "GDS AI Playbook", url: "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government", layer: uk_public, ref_pattern: '^P([1-9]|10)$'}
   ATRS: {name: "Algorithmic Transparency Recording Standard", url: "https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub", layer: uk_public, ref_pattern: '^(Tier [12]( .+)?|Scope .+)$'}   # template tiers, plus scope-policy items
   AICSCOP: {name: "AI Cyber Security Code of Practice", url: "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice", layer: uk_public, ref_pattern: '^([1-9]|1[0-3])\.\d{1,2}$'}   # provisions (principle.provision); sub-provisions folded into notes

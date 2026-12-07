@@ -180,7 +180,9 @@ def validate(meta, domains):
 
 
 STRENGTHS = {"direct", "partial"}
-HELD_BACK = {"AICM"}  # sources whose mapping is not published (AICM: until CSA agrees)
+HELD_BACK = set()  # sources whose mapping is not published (none: AICM published in 1.3.0 with CSA's agreement)
+IDS_ONLY = set()  # sources published by ID only: every item's label becomes "<SOURCE> <ref>" in all outputs (staged 26 Nov
+# 2026 in case CSA asks for the AICM cross-reference without our labels; add "AICM" to switch it on)
 CONFIDENCE = {"high", "medium", "low"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # Provenance (10 Nov 2026, Adrian): file-level mapped_by, reviewed_by, checked; per item confidence
@@ -194,6 +196,10 @@ def load_mappings():
     if d.is_dir():
         for f in sorted(d.glob("*.yaml")):
             out[f.name] = yaml.safe_load(f.read_text(encoding="utf-8"))
+            m = out[f.name] or {}
+            if m.get("source") in IDS_ONLY:
+                for it in m.get("items") or []:
+                    it["label"] = f"{m['source']} {it['ref']}"
     return out
 
 
