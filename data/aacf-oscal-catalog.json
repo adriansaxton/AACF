@@ -1,11 +1,11 @@
 {
  "catalog": {
-  "uuid": "bdefb3d7-e5f9-5bff-8dd1-d98e183a1dbf",
+  "uuid": "9eabf05e-58fc-5c80-b4c1-c8d70f8c9446",
   "metadata": {
    "title": "AI Adoption Controls Framework (AACF)",
-   "published": "2026-12-07T00:00:00Z",
-   "last-modified": "2026-12-07T00:00:00Z",
-   "version": "1.3.0",
+   "published": "2027-01-01T00:00:00Z",
+   "last-modified": "2027-01-01T00:00:00Z",
+   "version": "1.3.1",
    "oscal-version": "1.2.3",
    "props": [
     {
@@ -58,7 +58,7 @@
      ]
     }
    ],
-   "remarks": "Content licensed CC BY-SA 4.0. The AACF name and logo are not covered by that licence.\n\nEach control is scored from 0 to 5; Level 3 is the baseline:\n\n- Level 0 Absent: Confirmed absent: the evidence shows nothing is in place. Not known is recorded as insufficient evidence, not 0.\n- Level 1 Initial: Happens through individual effort; undocumented and inconsistent.\n- Level 2 Developing: Some practice and documentation, but partial, local or not yet enforced.\n- Level 3 Defined: Documented, owned, resourced and applied across the organisation.\n- Level 4 Managed: Measured, assured and reported; exceptions are caught and acted on.\n- Level 5 Optimising: Improved continuously against measured outcomes and external change.\n\nProperties in the namespace https://aacf.adriansaxton.com/ns/oscal are AACF terms: applies (the overlay a criterion depends on: core, PUB, PRV, HIR, GEN, AGT or BLD), accountable-role and contributing-role, lifecycle-stage, and cross-reference, whose value is a source code and a clause, item or risk identifier, with class direct (met at Level 3) or partial. Cross-references are the author's interpretation and are not a compliance finding. Source codes are listed in back-matter."
+   "remarks": "Content licensed CC BY-SA 4.0. The AACF name and logo are not covered by that licence.\n\nEach control is scored from 0 to 5; Level 3 is the baseline:\n\n- Level 0 Absent: Confirmed absent: the evidence shows nothing is in place. Not known is recorded as insufficient evidence, not 0.\n- Level 1 Initial: Happens through individual effort; undocumented and inconsistent.\n- Level 2 Developing: Some practice and documentation, but partial, local or not yet enforced.\n- Level 3 Defined: Documented, owned, resourced and applied across the organisation.\n- Level 4 Managed: Measured, assured and reported; exceptions are caught and acted on.\n- Level 5 Optimising: Improved continuously against measured outcomes and external change.\n\nProperties in the namespace https://aacf.adriansaxton.com/ns/oscal are AACF terms: applies (the overlay a criterion depends on: core, PUB, PRV, HIR, GEN, AGT or BLD), accountable-role and contributing-role, lifecycle-stage, and cross-reference, whose value is a source code and a clause, item or risk identifier, with class direct (met at Level 3) or partial. Cross-references are the author's interpretation and are not a compliance finding. Source codes are listed in back-matter. The cross-referenced publications keep their own copyright and terms, which this catalog's licence does not cover: see the remarks on each source in back-matter, and https://aacf.adriansaxton.com/about/#notice."
   },
   "groups": [
    {
@@ -37973,7 +37973,8 @@
       {
        "href": "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1"
       }
-     ]
+     ],
+     "remarks": "The CSA AI Controls Matrix (AICM) is the work of the Cloud Security Alliance (CSA). This cross-reference maps against AICM v1.1.1 by control ID only; the short descriptions are the author's own and no AICM text is reproduced. It is the author's mapping, not a CSA mapping, and has not been reviewed or endorsed by CSA, which publishes its own official mappings. The AICM remains under CSA's copyright terms and is not covered by this framework's licence. Obtain the AICM from the CSA: https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1"
     },
     {
      "uuid": "938cd1ad-8278-5364-b37b-641fb3d2b865",

@@ -7,6 +7,17 @@ From 12 November 2026 the website at https://aacf.adriansaxton.com is released s
 framework version. Versions 1.0.1, 1.1.1, 1.1.2 and 1.1.3 below changed only the website and repository; they are
 kept as published.
 
+## 1.3.1 (2027-01-01)
+
+Attribution only; no change to controls, criteria or cross-references.
+
+- **Source terms in every file:** the Cloud Security Alliance's notice for the AI Controls Matrix (AICM) v1.1.1 now
+  appears wherever its items are listed. In `data/aacf-oscal-catalog.json` it is on the AICM source in back-matter,
+  and the worked example's report carries it too. On the website it is also in the reference guide, the controls
+  matrix, both assessment workbooks, the control pages and the self-assessment results. In 1.3.0 it was only in
+  `data/aacf.json`, NOTICE.md and on the website's AICM page.
+- The OSCAL catalog's remarks now say that cross-referenced publications keep their own copyright and terms.
+
 ## 1.3.0 (2026-12-07)
 
 New cross-reference; no change to controls or criteria.

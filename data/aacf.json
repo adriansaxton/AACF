@@ -4,9 +4,9 @@
   "framework": {
    "name": "AI Adoption Controls Framework",
    "short_name": "AACF",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "status": "release",
-   "updated": "2026-12-07"
+   "updated": "2027-01-01"
   },
   "scale": {
    "baseline_level": 3,

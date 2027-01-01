@@ -1,6 +1,6 @@
 # AI adoption assessment: Westmere Standards Agency (fictional)
 
-Assessed against AI Adoption Controls Framework version 1.3.0. Report generated from `westmere-assessment.xlsx`; results are recomputed from the levels and targets entered. This is a framework assessment, not a certification or legal compliance opinion.
+Assessed against AI Adoption Controls Framework version 1.3.1. Report generated from `westmere-assessment.xlsx`; results are recomputed from the levels and targets entered. This is a framework assessment, not a certification or legal compliance opinion.
 
 | | |
 |---|---|
@@ -463,6 +463,8 @@ For each standard selected on the Profile sheet, an item's foundation is in plac
 | ASI04 | Agentic Supply Chain Vulnerabilities; malicious or compromised tools, plugins, prompts, model servers or other agents loaded at build or run time | SEC-03 (now 2) |
 | ASI09 | Human-Agent Trust Exploitation; people over-trusting a fluent or authoritative agent and approving harmful actions it proposes | RSK-07 (now 2) |
 | ASI10 | Rogue Agents; an agent drifting from its intended behaviour, or acting deceptively or harmfully, while appearing legitimate | MON-02 (now 2) |
+
+**CSA AI Controls Matrix (AICM) v1.1.1:** The CSA AI Controls Matrix (AICM) is the work of the Cloud Security Alliance (CSA). This cross-reference maps against AICM v1.1.1 by control ID only; the short descriptions are the author's own and no AICM text is reproduced. It is the author's mapping, not a CSA mapping, and has not been reviewed or endorsed by CSA, which publishes its own official mappings. The AICM remains under CSA's copyright terms and is not covered by this framework's licence. Obtain the AICM from the CSA: https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1
 
 Not selected: JSP 936 Part 1, MITRE AI Maturity Model, UNESCO AI Maturity Framework.
 

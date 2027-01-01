@@ -30,7 +30,7 @@ Progress on GitHub, by milestone: https://github.com/adriansaxton/AACF/milestone
 
 ## Later
 
-- **Agentic AI: identity, delegation and limits** ([#7](https://github.com/adriansaxton/AACF/issues/7)). Further agentic criteria on the identity and credentials an agent holds, least privilege for the tools it can use, running agents in a contained environment, undoing an agent's actions, agents acting for other agents, and spending and resource limits. Theme A1 in what the framework does not cover. *Planned.*
+- **Agentic AI: identity, delegation and limits** ([#7](https://github.com/adriansaxton/AACF/issues/7)). Further agentic criteria on the identity and credentials an agent holds, least privilege for the tools it can use, running agents in a contained environment, undoing an agent's actions, agents acting for other agents, recording in the AI inventory which agents rely on each other's output, and spending and resource limits. Theme A1 in what the framework does not cover. *Planned.*
 
 - **Intellectual property beyond contracts** ([#8](https://github.com/adriansaxton/AACF/issues/8)). Criteria on using content the organisation does not own when prompting or grounding AI, and on the licence terms of open models and datasets it adopts. Theme A2. *Planned.*
 

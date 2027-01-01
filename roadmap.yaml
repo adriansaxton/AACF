@@ -110,7 +110,8 @@ items:
     summary: >
       Further agentic criteria on the identity and credentials an agent holds, least privilege for the tools it can
       use, running agents in a contained environment, undoing an agent's actions, agents acting for other agents,
-      and spending and resource limits. Theme A1 in what the framework does not cover.
+      recording in the AI inventory which agents rely on each other's output, and spending and resource limits.
+      Theme A1 in what the framework does not cover.
     priority: High
     target_date: "2027-03-26"
     issue: 7
